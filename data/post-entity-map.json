@@ -4684,5 +4684,20 @@
     "tenant_key": "thq",
     "doctor_id": "dr-kim-jumin",
     "hospital_id": "hospital-thewells-jamsil"
+  },
+  {
+    "post_path": "content/gtop/ko/----/orthostatic-dizziness.md",
+    "source_article_url": "https://guritopbone.com/blog/orthostatic-dizziness",
+    "source_article_title": "앉았다 일어설 때마다 눈앞이 캄캄한 기립성 저혈압 증상과 대처법",
+    "primary_entity_id": "orthostatic-dizziness",
+    "entity_ids": [
+      "orthostatic-dizziness"
+    ],
+    "updated_at": "2026-11-30",
+    "sub_topic_type": null,
+    "is_pillar": true,
+    "tenant_key": "gtop",
+    "doctor_id": "dr-lee-sungwook",
+    "hospital_id": "hospital-guritopbone"
   }
 ]
