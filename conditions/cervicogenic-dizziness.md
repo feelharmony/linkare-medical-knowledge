@@ -5,7 +5,7 @@ entity_type: condition
 permalink: /conditions/cervicogenic-dizziness/
 title: 경추성 어지럼증
 title_en: cervicogenic dizziness
-description: 목의 통증·기능 이상과 함께 나타나는 어지럼으로, 다른 원인을 배제한 뒤 진단하는 임상 증후군
+description: '목의 통증·기능 이상과 함께 나타나는 어지럼으로, 다른 원인을 배제한 뒤 진단하는 임상 증후군'
 aliases:
   - 경추성 어지럼증
   - 경추성 어지럼
@@ -13,15 +13,16 @@ aliases:
   - 목에서 오는 어지럼
   - cervicogenic dizziness
   - cervical vertigo
-last_reviewed: '2026-11-20'
+last_reviewed: '2026-11-30'
 next_review: '2026-12-20'
 locked: false
 quality_status: review
-verified_by: 외부 문헌 PMID 대조 (NCBI esummary 제목·저자·연도, 초록 범위 확인)
-source_count: 11
+verified_by: '외부 문헌 PMID 대조 (NCBI esummary 제목·저자·연도, 초록 범위 확인)'
+source_count: 12
 source_count_external: 11
-source_count_clinic_pillar: 0
-clinic_footnote_ids: []
+source_count_clinic_pillar: 1
+clinic_footnote_ids:
+  - 12
 external_footnote_ids:
   - 1
   - 2
@@ -34,7 +35,7 @@ external_footnote_ids:
   - 9
   - 10
   - 11
-version: 1
+version: 2
 ---
 <div class="entity-summary" markdown="1">
 <p class="entity-summary-label">핵심 요약</p>
@@ -110,6 +111,8 @@ version: 1
 ### 원인이 특정된 드문 경우
 드문 유형인 회전성 척추동맥 어지럼은 자기공명 혈관조영(MRA), CT 혈관조영(CTA), 디지털 감산 혈관조영(DSA) 같은 검사로 동맥이 눌리는 부위가 정확히 확인되면 감압 수술이 선택 치료로 제시됩니다 [^5].
 
+신경학적 진찰과 안진검사로 귀와 뇌에서 오는 어지럼을 가려내고, 목이 원인으로 확인되면 상부경추·턱관절 교정으로 치료합니다[^12].
+
 ## 예후
 도수치료를 받은 만성 경추성 어지럼 환자에서 치료 12개월 뒤에도 어지럼 빈도와 장애 정도가 위약군보다 낮게 유지되어, 장기적인 이득이 보고되었습니다 [^10]. 근골격 소견에 맞춘 물리치료 후 추적한 연구에서는 6개월 뒤 응답자 17명 중 14명, 2년 뒤 11명이 어지럼이 없거나 줄었다고 답했으며, 저자들은 치료가 목 통증과 어지럼을 장기적으로 줄이지만 일부 환자에게는 **유지 전략(maintenance strategy)**이 필요할 수 있다고 보았습니다 [^7].
 
@@ -125,11 +128,13 @@ version: 1
 
 ---
 
+---
+
 ## Citations
-
 ### 자사 임상 자료
-
-<!-- pillar-patch 백필이 자동으로 채움. 신규 entity 작성 시점에는 비워 둠. -->
+<!-- LINKARE:CLINIC-CITATIONS (자동관리·편집금지) -->
+[^12]: [더웰스의원 — 목이 뻣뻣하게 굳은 날 찾아오는 경추성 어지럼증, 왜 고개 돌릴 때 심해질까](https://thewells.kr/blog/cervicogenic-dizziness) · 근거: "더웰스는 신경학적 진찰과 안진검사로 귀와 뇌에서 오는 어지럼을 먼저 가려내고, 목이 원인으로 확인되면 상부경추·턱관절 교정으로 치료합니다."
+<!-- /LINKARE:CLINIC-CITATIONS -->
 
 ### 외부 권위 출처
 [^1]: [Reiley AS, Vickory FM, Funderburg SE, et al. How to diagnose cervicogenic dizziness. Arch Physiother. 2017;7:12. PMID 29340206. DOI 10.1186/s40945-017-0040-x](https://pubmed.ncbi.nlm.nih.gov/29340206/)
@@ -146,3 +151,4 @@ version: 1
 
 ## Changelog
 - 2026-11-20 v1: 신규 entity 발행 — 발행 대기 글 1편이 가리키는 경추성 어지럼증 항목 신설. 정의·진단은 진단 접근 리뷰(Arch Physiother 2017)·임상 특징 체계적 문헌고찰(Health Sci Rep 2019), 병태는 고유감각 리뷰(J Clin Med 2022)·관점 논문(Front Neurol 2025)·기전 가설 리뷰(Pain Physician 2015), 증상은 증상 설문 연구(Laryngoscope Investig Otolaryngol 2019)·근골격 소견 연구(Disabil Rehabil 2007), 목 비틀림 검사는 정상 반응 연구(Phys Ther 2020), 치료·예후는 치료 메타분석(J Man Manip Ther 2022)·12개월 무작위 대조 연구(Man Ther 2015)·전정 재활 병행 체계적 문헌고찰(Chiropr Man Therap 2011)로 받침. source_count_external 0→11. PMID 11건 모두 NCBI esummary로 제목·저자·연도 확인, 각 문장은 초록 범위 안에서 작성. 자사 임상 자료는 원장 글 승인 경로로 보강 예정.
+- 2026-11-30 v2: 치료 enrich
