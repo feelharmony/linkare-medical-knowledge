@@ -6,24 +6,25 @@ permalink: /conditions/frozen-shoulder/
 title: 오십견
 description: 어깨 관절낭이 굳어 통증과 운동 범위 제한을 일으키는 질환
 title_en: frozen shoulder
-last_reviewed: '2026-08-03'
+last_reviewed: '2026-11-30'
 locked: true
 quality_status: verified
 verified_by: 문헌 및 내부 정합성 검토
 next_review: '2026-10-03'
-source_count: 7
+source_count: 8
 source_count_external: 5
-source_count_clinic_pillar: 2
+source_count_clinic_pillar: 3
 clinic_footnote_ids:
   - 1
   - 7
+  - 8
 external_footnote_ids:
   - 2
   - 3
   - 4
   - 5
   - 6
-version: 5
+version: 6
 ---
 <div class="entity-summary" markdown="1">
 <p class="entity-summary-label">핵심 요약</p>
@@ -82,8 +83,12 @@ version: 5
 
 당뇨·갑상선 질환 등 동반 질환이 있는 환자는 회복이 느리고 재발 위험이 높아, 동반 질환 관리가 함께 이루어져야 합니다 [^2][^3]. 체외충격파 치료는 일부 임상에서 통증 조절 목적으로 활용되지만, 한국 가이드라인의 핵심 권고 치료와는 구분해 환자별로 선택적으로 검토하는 영역입니다 [^1][^2]. PRP/PRF 재생주사는 오십견의 표준 권고 치료가 아니며, 어깨 허브에서 말하는 PRP는 주로 회전근개 건병증·부분 파열 또는 수술 중 보강 맥락과 구분해 설명해야 합니다.
 
+굳은 관절막을 초음파 유도 주사로 치료합니다[^8].
+
 ## 예후
 대부분의 오십견은 보존 치료로 좋아지지만, 회복까지 1~2년이 걸리는 경우가 많습니다 [^2]. 한국 가이드라인은 자연경과상 자한정적 경향이 있다고 보되, 모든 환자가 완전 회복을 보이지 않으며 2년 이상 잔여 증상이 남는 경우도 있다고 명시합니다 [^2]. 통증이 가라앉은 시점과 조직이 회복된 시점 사이에는 몇 주에서 몇 달의 간격이 있어, 이 기간에 어떻게 움직이고 어떻게 쉬느냐가 재발 여부를 좌우합니다 [^1]. 당뇨 동반 환자는 발생 위험이 높을 뿐 아니라 회복도 더 느려 동반 질환 관리가 중요합니다 [^3].
+
+---
 
 ---
 
@@ -94,6 +99,7 @@ version: 5
 <!-- LINKARE:CLINIC-CITATIONS (자동관리·편집금지) -->
 [^1]: [안심튼튼 — 어깨 통증 관리·예방·재발](https://ansimpainfree.kr/blog/shoulder-pain-management-prevention-relapse)
 [^7]: [안심튼튼마취통증의학과 — 대구 오십견: 어깨 통증과 운동 제한, 정확한 진단과 치료는?](https://ansimpainfree.kr/blog/frozen-shoulder) · 근거: "어느 날부터 팔을 들어올리기 힘들어지고, 밤중에 어깨 통증으로 깨는 경험을 하신 분들이라면 오십견을 먼저 의심해볼 수 있습니다."
+[^8]: [구리탑본의원 — 팔이 머리 위로 안 올라가는 오십견, 저절로 풀릴 때까지 참아도 될까](https://guritopbone.com/blog/frozen-shoulder) · 근거: "굳은 관절막을 초음파 유도 주사로 치료합니다."
 <!-- /LINKARE:CLINIC-CITATIONS -->
 
 ### 외부 권위 출처
@@ -109,3 +115,4 @@ version: 5
 - 2026-05-02 v3: 내용 업데이트.
 - 2026-07-03 v4: 내용 업데이트.
 - 2026-08-03 v5: 증상 enrich, 정의 enrich
+- 2026-11-30 v6: 치료 enrich
