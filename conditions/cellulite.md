@@ -5,7 +5,7 @@ entity_type: condition
 permalink: /conditions/cellulite/
 title: 셀룰라이트
 title_en: cellulite
-description: 허벅지·엉덩이 피부가 오목하게 패고 울퉁불퉁해 보이는 윤곽 변화로, 피하 섬유성 격막의 변화가 중심 기전으로 꼽히는 흔한 상태입니다.
+description: '허벅지·엉덩이 피부가 오목하게 패고 울퉁불퉁해 보이는 윤곽 변화로, 피하 섬유성 격막의 변화가 중심 기전으로 꼽히는 흔한 상태입니다.'
 aliases:
   - 셀룰라이트
   - 허벅지 셀룰라이트
@@ -15,17 +15,32 @@ aliases:
   - cellulite
   - gynoid lipodystrophy
   - edematous fibrosclerotic panniculopathy
-last_reviewed: '2026-11-13'
+last_reviewed: '2026-11-30'
 locked: false
 quality_status: review
 verified_by: 외부 문헌 PMID eutils 대조 (제목·저자·연도·초록 범위 확인)
 next_review: '2027-02-13'
-source_count: 14
+source_count: 15
 source_count_external: 14
-source_count_clinic_pillar: 0
-clinic_footnote_ids: []
-external_footnote_ids: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
-version: 1
+source_count_clinic_pillar: 1
+clinic_footnote_ids:
+  - 15
+external_footnote_ids:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+  - 13
+  - 14
+version: 2
 ---
 <div class="entity-summary" markdown="1">
 <p class="entity-summary-label">핵심 요약</p>
@@ -109,6 +124,8 @@ version: 1
 - **콜라게나제 주사(collagenase clostridium histolyticum-aaes, CCH)**: 피부 패임에 관여하는 섬유성 격막을 효소로 풀어 주는 주사입니다 [^14]. 엉덩이에 중등도~중증 셀룰라이트가 있는 여성 843명을 대상으로 한 두 건의 3상 무작위 위약대조시험(RELEASE-1·2)에서, 최대 3회 주사 후 71일째 의사·환자 평가가 모두 1단계 이상 좋아진 비율은 CCH군 37.1%·41.6%로 위약군 17.8%·11.2%보다 높았습니다 [^7]. 2단계 이상 개선 비율은 CCH군 7.6%·5.6%로 위약군(1.9%·0.5%)보다 높았지만 전체의 일부에 그쳤습니다 [^7]. 이상반응은 대부분 주사 부위에 국한됐고, 이상반응으로 중단한 비율은 4.3% 이하였습니다 [^7].
 - **두 시술의 이상반응 비교**: 14편(1,254명)을 묶은 메타분석에서 멍은 CCH 89%, 절단술 99%로 두 방법 모두 매우 흔했고, 진통제가 필요한 통증은 CCH 74%·절단술 60%, 경결(딱딱해짐)은 두 방법 모두 7%, 피부 변색은 CCH 16%·절단술 7%였습니다 [^13]. 두 방법 모두 효과가 있어 보이지만, 효과·안전성·비용을 직접 비교하려면 표준화된 연구가 더 필요하다고 결론지었습니다 [^13].
 
+피부 겉이 아니라 피하 근막과 섬유 격벽의 상태를 먼저 확인하고 그 깊은 층을 직접 다루는 관리를 시작해야 합니다[^15].
+
 ## 예후
 진피·지방·혈관·염증을 겨냥한 치료는 효과가 일관되지 않거나 단기간에 그치는 경향이 보고됐습니다 [^4]. 나이가 들수록 진피가 얇아지고, 나이가 많고 체질량지수가 높은 여성에서 셀룰라이트가 생기거나 심해질 위험이 가장 크므로 [^9], 시간이 지나며 모양이 더 뚜렷해질 수 있습니다. 체중 변화의 영향도 사람마다 달라, 감량 뒤 좋아지기도 하고 나빠지기도 합니다 [^8].
 
@@ -122,7 +139,14 @@ version: 1
 
 ---
 
+---
+
 ## Citations
+### 자사 임상 자료
+<!-- LINKARE:CLINIC-CITATIONS (자동관리·편집금지) -->
+[^15]: [더웰스의원 — 크림을 발라도 그대로인 허벅지 셀룰라이트, 왜 쉽게 안 풀릴까요?](https://thewells.kr/blog/cellulite) · 근거: "크림을 바르고 마사지기를 써 봤는데도 허벅지 뒤 셀룰라이트가 그대로라면, 피부 겉이 아니라 피하 근막과 섬유 격벽의 상태를 먼저 확인하고 그 깊은 층을 직접 다루는 관리를 시작해야 합니다."
+<!-- /LINKARE:CLINIC-CITATIONS -->
+
 ### 외부 권위 출처
 [^1]: [Luebberding S, Krueger N, Sadick NS. Cellulite: an evidence-based review. Am J Clin Dermatol. 2015;16(4):243-256. PMID 25940753. DOI 10.1007/s40257-015-0129-5](https://pubmed.ncbi.nlm.nih.gov/25940753/)
 [^2]: [Young VL, DiBernardo BE. Comparison of Cellulite Severity Scales and Imaging Methods. Aesthet Surg J. 2021;41(6):NP521-NP537. PMID 32785706. DOI 10.1093/asj/sjaa226](https://pubmed.ncbi.nlm.nih.gov/32785706/)
@@ -141,3 +165,4 @@ version: 1
 
 ## Changelog
 - 2026-11-13 v1: 신규 작성. 외부 문헌 14편(셀룰라이트 근거 기반 체계적 문헌고찰·치료법 비교 체계적 문헌고찰, 병태 총설 2편, 피하 구조 MRI·시신 생체역학 연구, 중증도 척도 검증·비교 연구, 바르는 제품 메타분석, 체중 감량 추적 연구, 격막 절단술 3년 추적 연구, 콜라게나제 3상 시험·연장 연구, 콜라게나제·절단술 이상반응 메타분석)으로 6섹션 작성. 셀룰라이트 글 1편의 entity 매핑 해소.
+- 2026-11-30 v2: 치료 enrich
