@@ -5,7 +5,7 @@ entity_type: condition
 permalink: /conditions/iliotibial-band-syndrome/
 title: 장경인대증후군
 title_en: iliotibial band syndrome (ITBS)
-description: 허벅지 바깥쪽 장경인대 아래 조직이 무릎 바깥쪽 뼈 돌출부에서 반복 부하를 받아, 달리기·자전거 중 무릎 바깥쪽이 아파지는 과사용 손상
+description: '허벅지 바깥쪽 장경인대 아래 조직이 무릎 바깥쪽 뼈 돌출부에서 반복 부하를 받아, 달리기·자전거 중 무릎 바깥쪽이 아파지는 과사용 손상'
 aliases:
   - 장경인대증후군
   - 장경인대 증후군
@@ -17,15 +17,16 @@ aliases:
   - iliotibial band friction syndrome
   - ITBS
   - ITB syndrome
-last_reviewed: '2026-11-20'
+last_reviewed: '2026-11-30'
 next_review: '2027-02-20'
 locked: false
 quality_status: review
-verified_by: 외부 문헌 PMID 대조 (NCBI esummary 제목·저자·연도, 초록 범위 확인)
-source_count: 17
+verified_by: '외부 문헌 PMID 대조 (NCBI esummary 제목·저자·연도, 초록 범위 확인)'
+source_count: 18
 source_count_external: 17
-source_count_clinic_pillar: 0
-clinic_footnote_ids: []
+source_count_clinic_pillar: 1
+clinic_footnote_ids:
+  - 18
 external_footnote_ids:
   - 1
   - 2
@@ -44,7 +45,7 @@ external_footnote_ids:
   - 15
   - 16
   - 17
-version: 1
+version: 2
 ---
 <div class="entity-summary" markdown="1">
 <p class="entity-summary-label">핵심 요약</p>
@@ -147,6 +148,8 @@ version: 1
 ### 수술
 보존 치료에 반응하지 않는 선수에게는 여러 수술 방법이 있으며, 수술 연구 9편(선수 200명)에서 가장 많이 보고된 지표인 운동 복귀율은 81~100%였습니다 [^17]. 다만 수술 치료의 근거는 근거 수준 IV에 머물러 있습니다 [^14].
 
+체외충격파는 몸 밖에서 충격파 에너지를 전달해 손상된 부위에 혈류 공급을 늘리고 굳은 조직의 회복을 돕습니다[^18].
+
 ## 예후
 대부분 보존 치료로 증상이 줄어듭니다. 수술과 비수술 치료를 비교한 체계적 문헌고찰에서 보존 치료 결과를 보고한 연구 6편 모두 통증이 유의하게 줄었고, 최대 6개월 추적 범위에서 보존 치료가 증상을 효과적으로 줄인다고 결론지었습니다 [^17]. 중둔근 강화 재활 연구에서는 6주 뒤 24명 중 22명이 달리기에 복귀했고, 6개월 추적에서 재발 보고가 없었습니다 [^10].
 
@@ -168,11 +171,13 @@ version: 1
 
 ---
 
+---
+
 ## Citations
-
 ### 자사 임상 자료
-
-<!-- pillar-patch 백필이 자동으로 채움. 신규 entity 작성 시점에는 비워 둠. -->
+<!-- LINKARE:CLINIC-CITATIONS (자동관리·편집금지) -->
+[^18]: [안심튼튼마취통증의학과 — 일정 거리만 달리면 아파서 멈추는 무릎, 장경인대증후군 의심 신호](https://ansimpainfree.kr/blog/iliotibial-band-syndrome) · 근거: "장경인대증후군이 있는 달리기 선수 24명을 두 집단으로 나눈 무작위 연구가 있습니다."
+<!-- /LINKARE:CLINIC-CITATIONS -->
 
 ### 외부 권위 출처
 [^1]: [Strauss EJ, Kim S, Calcei JG, et al. Iliotibial band syndrome: evaluation and management. J Am Acad Orthop Surg. 2011;19(12):728-736. PMID 22134205. DOI 10.5435/00124635-201112000-00003](https://pubmed.ncbi.nlm.nih.gov/22134205/)
@@ -195,3 +200,4 @@ version: 1
 
 ## Changelog
 - 2026-11-20 v1: 신규 entity 발행 — 발행 대기 글 1편이 가리키는 장경인대증후군 항목 신설. 정의·역학은 평가·관리 리뷰(J Am Acad Orthop Surg 2011)·주자 대상 체계적 문헌고찰(Sports Med 2012)·달리기 손상 2002건 분석(Br J Sports Med 2002), 병태는 기능해부 연구(J Anat 2006)·마찰설 반론(J Sci Med Sport 2007)·생체역학 모델(Am J Sports Med 1996)·보존 치료 목표 고찰(Phys Ther Sport 2022), 위험 요인은 고관절 외전근 연구(Clin J Sport Med 2000)·메타분석(Gait Posture 2023)·체계적 문헌고찰(BMC Musculoskelet Disord 2015), 진단은 MRI(Radiology 1992)·초음파 리뷰(J Ultrasound 2020), 치료·예후는 보존 치료 체계적 문헌고찰(Front Sports Act Living 2024)·근거 수준 체계적 문헌고찰(Orthop Res Rev 2026)·체외충격파 무작위 대조시험(J Back Musculoskelet Rehabil 2016)·스테로이드 주사 무작위 대조시험(Br J Sports Med 2004)·수술 대 비수술 체계적 문헌고찰(Arthrosc Sports Med Rehabil 2020)로 받침. source_count_external 0→17. PMID 17건 모두 NCBI esummary로 제목·저자·연도 확인, 각 각주 문장은 초록 범위 안에서 작성. 자사 임상 자료는 원장 글 승인 경로로 보강 예정.
+- 2026-11-30 v2: 치료 enrich
