@@ -4699,5 +4699,20 @@
     "tenant_key": "gtop",
     "doctor_id": "dr-lee-sungwook",
     "hospital_id": "hospital-guritopbone"
+  },
+  {
+    "post_path": "content/thq/ko/---/postural-kyphosis.md",
+    "source_article_url": "https://thewells.kr/blog/postural-kyphosis",
+    "source_article_title": "날개뼈 사이가 뻐근한 굽은등, 힘줘서 펴도 금방 돌아오는 이유",
+    "primary_entity_id": "postural-kyphosis",
+    "entity_ids": [
+      "postural-kyphosis"
+    ],
+    "updated_at": "2026-12-01",
+    "sub_topic_type": null,
+    "is_pillar": true,
+    "tenant_key": "thq",
+    "doctor_id": "dr-kim-jumin",
+    "hospital_id": "hospital-thewells-jamsil"
   }
 ]
