@@ -4729,5 +4729,20 @@
     "tenant_key": "thr",
     "doctor_id": "dr-park-sungjin",
     "hospital_id": "hospital-thewells-nowon"
+  },
+  {
+    "post_path": "content/thq/ko/---/facial-asymmetry-correction-lifting-timeline.md",
+    "source_article_url": "https://thewells.kr/blog/facial-asymmetry-correction-lifting-timeline",
+    "source_article_title": "안면비대칭 교정과 리프팅, 종합운동장역에서 보는 1개월과 3개월 뒤 변화",
+    "primary_entity_id": "facial-asymmetry",
+    "entity_ids": [
+      "facial-asymmetry"
+    ],
+    "updated_at": "2026-12-02",
+    "sub_topic_type": null,
+    "is_pillar": false,
+    "tenant_key": "thq",
+    "doctor_id": "dr-kim-jumin",
+    "hospital_id": "hospital-thewells-jamsil"
   }
 ]
