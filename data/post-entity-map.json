@@ -4759,5 +4759,20 @@
     "tenant_key": "gtop",
     "doctor_id": "dr-lee-sungwook",
     "hospital_id": "hospital-guritopbone"
+  },
+  {
+    "post_path": "content/apfree/ko/-/ankle-sprain.md",
+    "source_article_url": "https://ansimpainfree.kr/blog/ankle-sprain",
+    "source_article_title": "늘어난 인대와 찢어진 발목인대파열, 초음파 검사로 구분하는 법",
+    "primary_entity_id": "ankle-sprain",
+    "entity_ids": [
+      "ankle-sprain"
+    ],
+    "updated_at": "2026-12-03",
+    "sub_topic_type": null,
+    "is_pillar": true,
+    "tenant_key": "apfree",
+    "doctor_id": "dr-kwon-jinyeol",
+    "hospital_id": "hospital-ansimpainfree"
   }
 ]
