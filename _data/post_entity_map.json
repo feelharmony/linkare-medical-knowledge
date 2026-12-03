@@ -4774,5 +4774,20 @@
     "tenant_key": "apfree",
     "doctor_id": "dr-kwon-jinyeol",
     "hospital_id": "hospital-ansimpainfree"
+  },
+  {
+    "post_path": "content/thr/ko/--/telogen-effluvium-scalp-pain-trichodynia.md",
+    "source_article_url": "https://thewells.kr/blog/telogen-effluvium-scalp-pain-trichodynia",
+    "source_article_title": "휴지기탈모 두피통증 원인과 두피 관리, 노원역 초근접 카메라 검사",
+    "primary_entity_id": "telogen-effluvium",
+    "entity_ids": [
+      "telogen-effluvium"
+    ],
+    "updated_at": "2026-12-03",
+    "sub_topic_type": null,
+    "is_pillar": false,
+    "tenant_key": "thr",
+    "doctor_id": "dr-park-sungjin",
+    "hospital_id": "hospital-thewells-nowon"
   }
 ]
