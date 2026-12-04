@@ -4789,5 +4789,20 @@
     "tenant_key": "thr",
     "doctor_id": "dr-park-sungjin",
     "hospital_id": "hospital-thewells-nowon"
+  },
+  {
+    "post_path": "content/apfree/ko/--/occipital-nerve-block-effect-duration.md",
+    "source_article_url": "https://ansimpainfree.kr/blog/occipital-nerve-block-effect-duration",
+    "source_article_title": "후두신경 차단술 효과, 신기역에서 맞으면 얼마나 오래 갈까?",
+    "primary_entity_id": "occipital-neuralgia",
+    "entity_ids": [
+      "occipital-neuralgia"
+    ],
+    "updated_at": "2026-12-04",
+    "sub_topic_type": null,
+    "is_pillar": false,
+    "tenant_key": "apfree",
+    "doctor_id": "dr-kwon-jinyeol",
+    "hospital_id": "hospital-ansimpainfree"
   }
 ]
