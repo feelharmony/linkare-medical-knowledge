@@ -4834,5 +4834,20 @@
     "tenant_key": "gtop",
     "doctor_id": "dr-lee-sungwook",
     "hospital_id": "hospital-guritopbone"
+  },
+  {
+    "post_path": "content/gtop/ko/----/lumbar-disc-herniation.md",
+    "source_article_url": "https://guritopbone.com/blog/lumbar-disc-herniation",
+    "source_article_title": "허리디스크 신경뿌리 압박 원인과 C-arm 신경차단술",
+    "primary_entity_id": "lumbar-disc-herniation",
+    "entity_ids": [
+      "lumbar-disc-herniation"
+    ],
+    "updated_at": "2026-12-07",
+    "sub_topic_type": null,
+    "is_pillar": true,
+    "tenant_key": "gtop",
+    "doctor_id": "dr-lee-sungwook",
+    "hospital_id": "hospital-guritopbone"
   }
 ]
