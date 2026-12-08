@@ -4,7 +4,9 @@ entity_id: cluster-headache
 entity_type: condition
 permalink: /conditions/cluster-headache/
 title: 군발성 두통
-description: 편측 안와·관자놀이의 매우 심한 통증이 15~180분 발작 형태로 반복되며 같은 쪽 자율신경 증상을 동반하는 1차성 두통. 통증 강도가 매우 높아 신경과 평가가 필요하며, 급성기에는 고유량 산소·피하 sumatriptan, 예방에는 verapamil·후두하 스테로이드가 활용됩니다.
+description: >-
+  편측 안와·관자놀이의 매우 심한 통증이 15~180분 발작 형태로 반복되며 같은 쪽 자율신경 증상을 동반하는 1차성 두통. 통증 강도가 매우
+  높아 신경과 평가가 필요하며, 급성기에는 고유량 산소·피하 sumatriptan, 예방에는 verapamil·후두하 스테로이드가 활용됩니다.
 title_en: cluster headache
 aliases:
   - 군발성 두통
@@ -12,17 +14,23 @@ aliases:
   - 클러스터 두통
   - cluster headache
   - CH
-last_reviewed: '2026-05-03'
+last_reviewed: '2026-12-08'
 locked: true
 quality_status: verified
 verified_by: 문헌 및 내부 정합성 검토
 next_review: '2026-08-09'
-source_count: 5
-version: 2
+source_count: 6
+version: 3
 source_count_external: 5
-source_count_clinic_pillar: 0
-clinic_footnote_ids: []
-external_footnote_ids: [2, 3, 4, 5, 6]
+source_count_clinic_pillar: 1
+clinic_footnote_ids:
+  - 7
+external_footnote_ids:
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
 ---
 <div class="entity-summary" markdown="1">
 <p class="entity-summary-label">핵심 요약</p>
@@ -102,22 +110,27 @@ Level B로 비강 sumatriptan, sphenopalatine ganglion 자극이 제시됩니다
 - 흡연·고도 변화·강한 냄새 등 유발 인자 인식
 - 야간 발작 가능성 — 산소·구급 약제 비치 안내
 
+초음파 유도 후두신경 주사를 사용하여 군발두통을 치료합니다[^7].
+
 ## 예후
 군발성 두통은 발작기·관해기를 반복하는 만성 신경 질환이며, 발작기 동안 매우 높은 강도의 통증을 동반하므로 신경과 진료에서 단계적으로 관리합니다 [^3][^5]. 환자의 약 80~90%는 발작성 군발성 두통이며, 일부에서 만성형으로 진행하거나 만성형에서 발작성으로 변화하는 경우가 보고됩니다 [^5]. 정확한 진단·산소요법·트립탄·verapamil·후두하 스테로이드 등 단계적 치료로 발작 강도·빈도를 감소시킬 수 있습니다.
 
+---
+
 ## Citations
+### 자사 임상 자료
+<!-- LINKARE:CLINIC-CITATIONS (자동관리·편집금지) -->
+[^7]: [더웰스의원 — 군발두통, 정해진 시각에 찾아오는 통증의 원인과 신경과 치료](https://thewells.kr/blog/cluster-headache) · 근거: "더웰스는 군발두통에 초음파 유도 후두신경 주사를 씁니다."
+<!-- /LINKARE:CLINIC-CITATIONS -->
+
 ### 외부 권위 출처
-
 [^2]: [Headache Classification Committee of the International Headache Society (IHS). The International Classification of Headache Disorders, 3rd edition (ICHD-3). Cephalalgia. 2018;38(1):1-211. PMID 29368949. DOI 10.1177/0333102417738202](https://pubmed.ncbi.nlm.nih.gov/29368949/)
-
 [^3]: [Viera AJ, Antono B. Acute Headache in Adults: A Diagnostic Approach. Am Fam Physician. 2022;106(3):260-268. PMID 36126007](https://pubmed.ncbi.nlm.nih.gov/36126007/)
-
 [^4]: [Expert Panel on Neurological Imaging. ACR Appropriateness Criteria® Headache: 2022 Update. J Am Coll Radiol. 2023;20(5S):S70-S93. PMID 37236753. DOI 10.1016/j.jacr.2023.02.018](https://pubmed.ncbi.nlm.nih.gov/37236753/)
-
 [^5]: [Robbins MS, Starling AJ, Pringsheim TM, Becker WJ, Schwedt TJ. Treatment of Cluster Headache: The American Headache Society Evidence-Based Guidelines. Headache. 2016;56(7):1093-1106. PMID 27432623. DOI 10.1111/head.12866](https://pubmed.ncbi.nlm.nih.gov/27432623/)
-
 [^6]: [May A, Evers S, Goadsby PJ, et al. European Academy of Neurology guidelines on the treatment of cluster headache. Eur J Neurol. 2023;30(10):2955-2979. PMID 37515405. DOI 10.1111/ene.15956](https://pubmed.ncbi.nlm.nih.gov/37515405/)
 
 ## Changelog
 - 2026-05-03 v2: 내용 업데이트.
 - 2026-05-03 v1: 내용 업데이트.
+- 2026-12-08 v3: 치료 enrich
