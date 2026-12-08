@@ -4,7 +4,9 @@ entity_id: ankle-sprain
 entity_type: condition
 permalink: /conditions/ankle-sprain/
 title: 발목 염좌 (발목인대 손상)
-description: 발이 안쪽으로 꺾이면서 발목 바깥쪽 인대가 늘어나거나 찢어지는 손상. 골절을 먼저 거른 뒤 지연 신체검사와 초음파로 인대 손상 정도를 가리며, 보조기와 운동 중심의 기능적 치료로 회복과 재발 예방을 함께 다룹니다.
+description: >-
+  발이 안쪽으로 꺾이면서 발목 바깥쪽 인대가 늘어나거나 찢어지는 손상. 골절을 먼저 거른 뒤 지연 신체검사와 초음파로 인대 손상 정도를
+  가리며, 보조기와 운동 중심의 기능적 치료로 회복과 재발 예방을 함께 다룹니다.
 title_en: ankle sprain (lateral ankle ligament injury)
 aliases:
   - 발목 염좌
@@ -16,15 +18,16 @@ aliases:
   - 전거비인대 손상
   - ankle sprain
   - lateral ankle sprain
-last_reviewed: '2026-11-27'
+last_reviewed: '2026-12-08'
 locked: false
 quality_status: review
 verified_by: 외부 문헌 PMID 대조 (NCBI eutils esummary·초록 확인)
 next_review: '2027-02-27'
-source_count: 11
+source_count: 12
 source_count_external: 11
-source_count_clinic_pillar: 0
-clinic_footnote_ids: []
+source_count_clinic_pillar: 1
+clinic_footnote_ids:
+  - 12
 external_footnote_ids:
   - 1
   - 2
@@ -37,7 +40,7 @@ external_footnote_ids:
   - 9
   - 10
   - 11
-version: 1
+version: 2
 ---
 <div class="entity-summary" markdown="1">
 <p class="entity-summary-label">핵심 요약</p>
@@ -130,6 +133,8 @@ version: 1
 | 치료용 초음파 | 근거 불충분 |
 | 수술·침 치료 | 근거 상충. 수술은 운동 치료에 반응하지 않는 경우로 제한 |
 
+발목 재활치료는 다친 뒤 굳은 발목이 움직이는 범위를 되찾고, 발을 바깥으로 젖혀 꺾임을 막아 주는 종아리 바깥쪽 근육의 힘을 기르며, 한 발로 섰을 때 흔들리지 않는 균형을 회복하는 치료입니다[^12].
+
 ## 예후
 급성 외측 염좌의 통증은 **첫 2주 안에 빠르게 줄어듭니다**. 그러나 1년 뒤에도 5~33%가 통증을 호소하고, 3년 안에 완전 회복을 보고한 비율은 36~85%로 연구마다 폭이 넓습니다 [^10]. 재염좌는 3~34%에서 보고되며, 주관적 불안정감은 고품질 연구 기준 0~33%로 나타났습니다 [^10].
 
@@ -143,8 +148,13 @@ version: 1
 
 ---
 
+---
+
 ## Citations
 ### 자사 임상 자료
+<!-- LINKARE:CLINIC-CITATIONS (자동관리·편집금지) -->
+[^12]: [안심튼튼마취통증의학과 — 늘어난 인대와 찢어진 발목인대파열, 초음파 검사로 구분하는 법](https://ansimpainfree.kr/blog/ankle-sprain) · 근거: "발목 재활치료는 다친 뒤 굳은 발목이 움직이는 범위를 되찾고, 발을 바깥으로 젖혀 꺾임을 막아 주는 종아리 바깥쪽 근육의 힘을 기르며, 한 발로 섰을 때 흔들리지 않는 균형을 회복하는 치료입니다."
+<!-- /LINKARE:CLINIC-CITATIONS -->
 
 ### 외부 권위 출처
 [^1]: [Delahunt E, Bleakley CM, Bossard DS, et al. Clinical assessment of acute lateral ankle sprain injuries (ROAST): 2019 consensus statement and recommendations of the International Ankle Consortium. Br J Sports Med. 2018;52(20):1304-1310. PMID 29886432. DOI 10.1136/bjsports-2017-098885](https://pubmed.ncbi.nlm.nih.gov/29886432/)
@@ -161,3 +171,4 @@ version: 1
 
 ## Changelog
 - 2026-11-27 v1: 신규 작성. 정의·병태는 International Ankle Consortium 합의문과 역학·손상 기전 리뷰, 진단은 오타와 발목 규칙 SR·지연 신체검사 연구·초음파 메타분석 2편, 치료는 네덜란드 근거 기반 가이드라인 개정판과 SR overview, 예후는 임상 경과 SR로 받침. source_count_external 0→11.
+- 2026-12-08 v2: 치료 enrich
