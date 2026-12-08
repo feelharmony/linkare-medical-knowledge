@@ -4,7 +4,9 @@ entity_id: postural-kyphosis
 entity_type: condition
 permalink: /conditions/postural-kyphosis/
 title: 자세성 후만증 (굽은등)
-description: 등뼈(흉추)가 뒤로 굽은 곡선이 커졌지만 척추뼈 모양 변형 없이 자세에서 비롯된 유연한 굽은등. 척추뼈 쐐기 변형이 있는 쇼이어만병과 구분하며, 근력 강화 중심의 운동치료가 일차 관리입니다.
+description: >-
+  등뼈(흉추)가 뒤로 굽은 곡선이 커졌지만 척추뼈 모양 변형 없이 자세에서 비롯된 유연한 굽은등. 척추뼈 쐐기 변형이 있는 쇼이어만병과
+  구분하며, 근력 강화 중심의 운동치료가 일차 관리입니다.
 title_en: postural kyphosis (postural thoracic hyperkyphosis)
 aliases:
   - 굽은등
@@ -16,15 +18,16 @@ aliases:
   - postural kyphosis
   - postural hyperkyphosis
   - round back
-last_reviewed: '2026-11-27'
+last_reviewed: '2026-12-08'
 locked: false
 quality_status: review
-verified_by: 외부 문헌 PMID 대조 (NCBI eutils esummary 직조회로 제목·저자·연도·저널 확인, 본문 서술은 각 초록 범위로 제한)
+verified_by: '외부 문헌 PMID 대조 (NCBI eutils esummary 직조회로 제목·저자·연도·저널 확인, 본문 서술은 각 초록 범위로 제한)'
 next_review: '2027-02-27'
-source_count: 12
+source_count: 13
 source_count_external: 12
-source_count_clinic_pillar: 0
-clinic_footnote_ids: []
+source_count_clinic_pillar: 1
+clinic_footnote_ids:
+  - 13
 external_footnote_ids:
   - 1
   - 2
@@ -38,7 +41,7 @@ external_footnote_ids:
   - 10
   - 11
   - 12
-version: 1
+version: 2
 ---
 <div class="entity-summary" markdown="1">
 <p class="entity-summary-label">핵심 요약</p>
@@ -131,6 +134,8 @@ version: 1
 ### 수술
 소아·청소년의 둥근 후만에서 수술은 고학년 소아의 심한 경직성 후만이나, 치료에 반응하지 않는 통증·신경학적 결손을 일으키는 경우로 제한됩니다 [^4]. 유연한 자세성 후만증은 운동 중심의 보존적 관리가 기본입니다.
 
+힘을 주어 억지로 편 굽은등은 등 근육이 버티는 동안만 유지되며, 근육이 지치는 순간 굳어 있던 굽은 자리로 되돌아갑니다[^13].
+
 ## 예후
 소아·청소년의 둥근 후만은 자연 경과가 양호하고 성인기에도 잘 견디는 것으로 보고됩니다 [^4]. 연구에서는 3개월 이내의 구조화된 운동 프로그램으로 후만각 개선이 보고됐습니다 [^9][^11].
 
@@ -148,8 +153,13 @@ version: 1
 
 ---
 
+---
+
 ## Citations
 ### 자사 임상 자료
+<!-- LINKARE:CLINIC-CITATIONS (자동관리·편집금지) -->
+[^13]: [더웰스의원 — 날개뼈 사이가 뻐근한 굽은등, 힘줘서 펴도 금방 돌아오는 이유](https://thewells.kr/blog/postural-kyphosis) · 근거: "힘을 주어 억지로 편 굽은등은 등 근육이 버티는 동안만 유지되며, 근육이 지치는 순간 굳어 있던 굽은 자리로 되돌아갑니다."
+<!-- /LINKARE:CLINIC-CITATIONS -->
 
 ### 외부 권위 출처
 [^1]: [Mansfield JT, Bennett M. Scheuermann Disease. In: StatPearls. Treasure Island (FL): StatPearls Publishing; 2023. PMID 29763141](https://pubmed.ncbi.nlm.nih.gov/29763141/)
@@ -167,3 +177,4 @@ version: 1
 
 ## Changelog
 - 2026-11-27 v1: 신규 작성. 정의·병태(정상 후만 범위와 나이, 근력의 역할, 노인성 과후만과의 관계)·증상·진단(유연성 확인, 비방사선 측정, X-ray 쇼이어만병 감별)·치료(운동치료·도수치료·근거 부족 방법)·예후를 외부 근거 12편(StatPearls 쇼이어만병, 청소년·성인 과후만 운동 체계적 문헌고찰·메타분석 3편, 정상값 체계적 문헌고찰, 측정 도구 메타분석, 자세성 후만증 RCT 2편, 소아 후만 리뷰, 노인성 과후만 리뷰, 삶의 질·등 위쪽 통증 단면 연구)으로 받침. PMID는 NCBI eutils esummary 직조회로 제목·저자·연도·저널 확인. 자사 임상 자료 연결은 발행 후 보강 예정.
+- 2026-12-08 v2: 치료 enrich
