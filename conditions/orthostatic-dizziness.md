@@ -4,7 +4,9 @@ entity_id: orthostatic-dizziness
 entity_type: condition
 permalink: /conditions/orthostatic-dizziness/
 title: 기립성 어지럼 (기립성 저혈압·기립불내성)
-description: 누웠다 일어설 때 눈앞이 캄캄해지거나 붕 뜨는 비회전성 어지럼. 기립 전후 혈압·심박 반응으로 기립성 저혈압과 기립성 빈맥 증후군을 나누고, 빈혈·약물·심장 원인을 함께 가려 접근합니다.
+description: >-
+  누웠다 일어설 때 눈앞이 캄캄해지거나 붕 뜨는 비회전성 어지럼. 기립 전후 혈압·심박 반응으로 기립성 저혈압과 기립성 빈맥 증후군을 나누고,
+  빈혈·약물·심장 원인을 함께 가려 접근합니다.
 title_en: 'orthostatic dizziness (orthostatic hypotension, orthostatic intolerance)'
 aliases:
   - 기립성 어지럼
@@ -16,7 +18,7 @@ aliases:
   - orthostatic dizziness
   - orthostatic hypotension
   - orthostatic intolerance
-last_reviewed: '2026-10-26'
+last_reviewed: '2026-12-08'
 locked: false
 quality_status: verified
 verified_by: 문헌 실조회 검증 (PMID 전건 PubMed esummary 대조)
@@ -34,7 +36,7 @@ external_footnote_ids:
   - 5
   - 6
   - 7
-version: 2
+version: 3
 ---
 ## 정의
 기립성 어지럼은 **누웠거나 앉아 있다가 몸을 세울 때 생기는 비회전성 어지럼**을 가리킵니다. 세상이 도는 회전성 어지럼과 달리 눈앞이 캄캄해지거나 머리가 붕 뜨는 전실신(presyncope) 양상으로 나타나며, 자세를 되돌리면 대개 짧게 가라앉습니다 [^2][^3].
@@ -88,6 +90,8 @@ version: 2
 ## 관련 항목
 - [어지럼](/symptoms/dizziness/)
 - [이석증](/conditions/bppv/)
+
+---
 
 ---
 
