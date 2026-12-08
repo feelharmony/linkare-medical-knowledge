@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-08",
   "entities": {
     "aging": [
       {
@@ -1278,6 +1278,16 @@
           "treatment"
         ],
         "excerpt": "생활 자세를 교정하고 팔꿈치 구간의 압박을 덜어주는 비수술 치료에 초점을 둡니다."
+      },
+      {
+        "footnote_id": 7,
+        "url": "https://thewells.kr/blog/cubital-tunnel-syndrome",
+        "title": "더웰스의원 — 새끼손가락 저림과 둔해진 손끝 감각, 목디스크와 팔꿈치 신경병증 구별법",
+        "post_id": "64f4e158-6757-4f3a-85ed-9a8ac693df87",
+        "anchors": [
+          "treatment"
+        ],
+        "excerpt": "프롤로존은 초음파로 팔꿈치 안쪽의 신경과 주변 조직을 직접 보면서 프롤로 주사에 오존 주사를 함께 놓는 치료입니다."
       }
     ],
     "fibromyalgia": [
