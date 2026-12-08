@@ -5,7 +5,7 @@ entity_type: condition
 permalink: /conditions/cubital-tunnel-syndrome/
 title: 주관절 척골신경 포착
 title_en: cubital tunnel syndrome
-description: 팔꿈치 주관절 터널 부위에서 척골신경이 압박되어 약지·새끼손가락 저림, 팔꿈치 굽힘 시 악화, 손 힘 저하를 유발하는 말초신경 포착 질환
+description: '팔꿈치 주관절 터널 부위에서 척골신경이 압박되어 약지·새끼손가락 저림, 팔꿈치 굽힘 시 악화, 손 힘 저하를 유발하는 말초신경 포착 질환'
 aliases:
   - 주관절 척골신경 포착
   - 주관절 터널 증후군
@@ -13,23 +13,24 @@ aliases:
   - 척골신경병증
   - cubital tunnel syndrome
   - ulnar neuropathy at the elbow
-last_reviewed: '2026-11-06'
+last_reviewed: '2026-12-08'
 next_review: '2026-10-03'
 locked: true
 quality_status: verified
 verified_by: 문헌 및 내부 정합성 검토
-source_count: 6
+source_count: 7
 source_count_external: 5
-source_count_clinic_pillar: 1
+source_count_clinic_pillar: 2
 clinic_footnote_ids:
   - 6
+  - 7
 external_footnote_ids:
   - 1
   - 2
   - 3
   - 4
   - 5
-version: 2
+version: 3
 ---
 ## 정의
 주관절 척골신경 포착(cubital tunnel syndrome, ulnar neuropathy at the elbow)은 [팔꿈치](/body-parts/elbow/) 안쪽 뒤편을 지나는 척골신경이 주관절 터널 부위에서 압박·견인·마찰을 받아 약지·새끼손가락 저림, 손 힘 저하, 미세동작 장애를 일으키는 말초신경 포착 질환입니다 [^1][^2].
@@ -65,6 +66,8 @@ version: 2
 
 신경을 누르는 생활 자세를 교정하고 팔꿈치 구간의 압박을 덜어주는 비수술 치료에 초점을 둡니다[^6].
 
+프롤로존은 초음파로 팔꿈치 안쪽의 신경과 주변 조직을 직접 보면서 프롤로 주사에 오존 주사를 함께 놓는 치료입니다[^7].
+
 ## 예후
 경도·초기 주관절 척골신경 포착은 자세 교정, 야간 보조, 활동 조절로 호전될 수 있습니다 [^1][^3]. 그러나 감각 저하가 지속되거나 손 근육 위축이 생긴 뒤에는 회복이 제한될 수 있어, 저림이 반복되거나 손 힘이 빠지는 경우에는 조기 평가가 중요합니다 [^1][^5].
 
@@ -74,10 +77,13 @@ version: 2
 
 ---
 
+---
+
 ## Citations
 ### 자사 임상 자료
 <!-- LINKARE:CLINIC-CITATIONS (자동관리·편집금지) -->
 [^6]: [안심튼튼마취통증의학과 — 팔꿈치 안쪽이 찌릿하고 새끼손가락 저릴 때 의심하는 팔꿈치터널증후군](https://ansimpainfree.kr/blog/cubital-tunnel-syndrome) · 근거: "생활 자세를 교정하고 팔꿈치 구간의 압박을 덜어주는 비수술 치료에 초점을 둡니다."
+[^7]: [더웰스의원 — 새끼손가락 저림과 둔해진 손끝 감각, 목디스크와 팔꿈치 신경병증 구별법](https://thewells.kr/blog/cubital-tunnel-syndrome) · 근거: "프롤로존은 초음파로 팔꿈치 안쪽의 신경과 주변 조직을 직접 보면서 프롤로 주사에 오존 주사를 함께 놓는 치료입니다."
 <!-- /LINKARE:CLINIC-CITATIONS -->
 
 ### 외부 권위 출처
@@ -90,3 +96,4 @@ version: 2
 ## Changelog
 - 2026-07-03 v1: 내용 업데이트.
 - 2026-11-06 v2: 치료 enrich
+- 2026-12-08 v3: 치료 enrich
