@@ -4864,5 +4864,20 @@
     "tenant_key": "thq",
     "doctor_id": "dr-kim-jumin",
     "hospital_id": "hospital-thewells-jamsil"
+  },
+  {
+    "post_path": "content/apfree/ko/----/lumbar-sprain-bed-rest-or-stay-active.md",
+    "source_article_url": "https://ansimpainfree.kr/blog/lumbar-sprain-bed-rest-or-stay-active",
+    "source_article_title": "요추염좌로 허리를 못 펼 때, 반야월에서 누워 쉬어야 할까?",
+    "primary_entity_id": "rehabilitation-therapy",
+    "entity_ids": [
+      "rehabilitation-therapy"
+    ],
+    "updated_at": "2026-12-08",
+    "sub_topic_type": null,
+    "is_pillar": false,
+    "tenant_key": "apfree",
+    "doctor_id": "dr-kwon-jinyeol",
+    "hospital_id": "hospital-ansimpainfree"
   }
 ]
