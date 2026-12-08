@@ -6,19 +6,20 @@ permalink: /conditions/lumbar-disc-herniation/
 title: 허리디스크
 description: 요추 추간판이 탈출하여 신경을 압박하는 질환
 title_en: lumbar disc herniation
-last_reviewed: '2026-10-26'
+last_reviewed: '2026-12-08'
 locked: true
 quality_status: verified
 verified_by: 문헌 및 내부 정합성 검토
 next_review: '2026-08-09'
-source_count: 10
-version: 6
+source_count: 11
+version: 7
 source_count_external: 7
-source_count_clinic_pillar: 3
+source_count_clinic_pillar: 4
 clinic_footnote_ids:
   - 1
   - 2
   - 10
+  - 11
 external_footnote_ids:
   - 3
   - 4
@@ -83,6 +84,8 @@ external_footnote_ids:
 
 통증이 허용하는 일상 움직임은 유지합니다[^10].
 
+C-arm으로 바늘 끝을 보면서 신경뿌리 주위에 약물을 넣는 신경차단술을 시행합니다[^11].
+
 ## 예후
 대부분의 환자는 6~12주 내 보존 치료로 증상이 호전되며, 영상학적 재흡수와 기능 회복은 수개월에 걸쳐 진행될 수 있습니다 [^1][^2][^3][^9]. 증상이 장기간 지속되는 경우 회복 기간이 더 길어질 수 있으며, 다리 저림이 동반된 경우 적절한 시점에 평가받는 것이 회복에 도움이 됩니다.
 
@@ -101,12 +104,15 @@ external_footnote_ids:
 
 ---
 
+---
+
 ## Citations
 ### 자사 임상 자료
 <!-- LINKARE:CLINIC-CITATIONS (자동관리·편집금지) -->
 [^1]: [안심튼튼 — 허리디스크 원인, 증상, 진단](https://ansimpainfree.kr/blog/lumbar-disc-herniation)
 [^2]: [안심튼튼 — 허리디스크 증상, 허리보다 다리가 먼저 아픈 이유](https://ansimpainfree.kr/knowledge/leg-pain-before-back-pain-herniated-disk)
 [^10]: [더웰스의원 — 허리디스크 원인과 증상, 다리 저림부터 단계별 치료까지](https://thewells.kr/blog/lower-back-disc-causes-symptoms-treatment) · 근거: "통증이 허용하는 일상 움직임은 유지합니다."
+[^11]: [구리탑본의원 — 허리디스크 신경뿌리 압박 원인과 C-arm 신경차단술](https://guritopbone.com/blog/lumbar-disc-herniation) · 근거: "C-arm으로 바늘 끝을 보면서 그 신경뿌리 주위에 약물을 넣는 신경차단술을 시행합니다."
 <!-- /LINKARE:CLINIC-CITATIONS -->
 
 ### 외부 권위 출처
@@ -125,3 +131,4 @@ external_footnote_ids:
 - 2026-10-12: 외부 각주 서지 보완([^9] 링크만 있던 것에 저자·제목·저널 기재, PMID 동일).
 - 2026-10-26 v6: 치료 enrich
 - 2026-11-02: Zou 2024 국가 비교 「등 다른 주요 국가들보다」 삭제 — 초록상 튀르키예 83.68% 가 한국보다 높음.
+- 2026-12-08 v7: 치료 enrich
