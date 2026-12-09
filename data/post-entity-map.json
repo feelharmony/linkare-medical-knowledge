@@ -4909,5 +4909,20 @@
     "tenant_key": "thq",
     "doctor_id": "dr-kim-jumin",
     "hospital_id": "hospital-thewells-jamsil"
+  },
+  {
+    "post_path": "content/gtop/ko/---/carpal-tunnel-syndrome-ultrasound-guided-injection.md",
+    "source_article_url": "https://guritopbone.com/blog/carpal-tunnel-syndrome-ultrasound-guided-injection",
+    "source_article_title": "손목터널증후군 치료, 구리시에서 초음파 주사와 일반 주사 차이",
+    "primary_entity_id": "carpal-tunnel-syndrome",
+    "entity_ids": [
+      "carpal-tunnel-syndrome"
+    ],
+    "updated_at": "2026-12-09",
+    "sub_topic_type": null,
+    "is_pillar": false,
+    "tenant_key": "gtop",
+    "doctor_id": "dr-lee-sungwook",
+    "hospital_id": "hospital-guritopbone"
   }
 ]
