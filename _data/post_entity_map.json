@@ -4894,5 +4894,20 @@
     "tenant_key": "thr",
     "doctor_id": "dr-park-sungjin",
     "hospital_id": "hospital-thewells-nowon"
+  },
+  {
+    "post_path": "content/thq/ko/--/vestibular-migraine-symptoms-dizziness-without-headache.md",
+    "source_article_url": "https://thewells.kr/blog/vestibular-migraine-symptoms-dizziness-without-headache",
+    "source_article_title": "전정편두통 증상, 두통 없이 어지러워도 석촌동 신경과 가야 하나요?",
+    "primary_entity_id": "vestibular-migraine",
+    "entity_ids": [
+      "vestibular-migraine"
+    ],
+    "updated_at": "2026-12-09",
+    "sub_topic_type": null,
+    "is_pillar": false,
+    "tenant_key": "thq",
+    "doctor_id": "dr-kim-jumin",
+    "hospital_id": "hospital-thewells-jamsil"
   }
 ]
