@@ -4879,5 +4879,20 @@
     "tenant_key": "apfree",
     "doctor_id": "dr-kwon-jinyeol",
     "hospital_id": "hospital-ansimpainfree"
+  },
+  {
+    "post_path": "content/thr/ko/----/alopecia.md",
+    "source_article_url": "https://thewells.kr/blog/alopecia",
+    "source_article_title": "탈모 종류, 내 증상은 어디에 해당하고 어떤 검사를 받을까?",
+    "primary_entity_id": "alopecia",
+    "entity_ids": [
+      "alopecia"
+    ],
+    "updated_at": "2026-12-09",
+    "sub_topic_type": null,
+    "is_pillar": true,
+    "tenant_key": "thr",
+    "doctor_id": "dr-park-sungjin",
+    "hospital_id": "hospital-thewells-nowon"
   }
 ]
