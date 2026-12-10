@@ -4924,5 +4924,20 @@
     "tenant_key": "gtop",
     "doctor_id": "dr-lee-sungwook",
     "hospital_id": "hospital-guritopbone"
+  },
+  {
+    "post_path": "content/apfree/ko/--/de-quervain.md",
+    "source_article_url": "https://ansimpainfree.kr/blog/de-quervain",
+    "source_article_title": "엄지 힘줄 2개가 붓는 드퀘르뱅 건초염, 초음파 진단과 주사",
+    "primary_entity_id": "de-quervain",
+    "entity_ids": [
+      "de-quervain"
+    ],
+    "updated_at": "2026-12-10",
+    "sub_topic_type": null,
+    "is_pillar": true,
+    "tenant_key": "apfree",
+    "doctor_id": "dr-kwon-jinyeol",
+    "hospital_id": "hospital-ansimpainfree"
   }
 ]
