@@ -4939,5 +4939,20 @@
     "tenant_key": "apfree",
     "doctor_id": "dr-kwon-jinyeol",
     "hospital_id": "hospital-ansimpainfree"
+  },
+  {
+    "post_path": "content/apfree/ko/----/herpes-zoster-nerve-block-how-many-sessions.md",
+    "source_article_url": "https://ansimpainfree.kr/blog/herpes-zoster-nerve-block-how-many-sessions",
+    "source_article_title": "대상포진 신경차단술, 안심역에서 몇 번이나 맞아야 하나요?",
+    "primary_entity_id": "zoster",
+    "entity_ids": [
+      "zoster"
+    ],
+    "updated_at": "2026-12-11",
+    "sub_topic_type": null,
+    "is_pillar": false,
+    "tenant_key": "apfree",
+    "doctor_id": "dr-kwon-jinyeol",
+    "hospital_id": "hospital-ansimpainfree"
   }
 ]
