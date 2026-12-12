@@ -4954,5 +4954,20 @@
     "tenant_key": "apfree",
     "doctor_id": "dr-kwon-jinyeol",
     "hospital_id": "hospital-ansimpainfree"
+  },
+  {
+    "post_path": "content/thq/ko/---/cold-hands-and-feet.md",
+    "source_article_url": "https://thewells.kr/blog/cold-hands-and-feet",
+    "source_article_title": "긴장하면 손발이 더 차가운 수족냉증, 자율신경 문제일까?",
+    "primary_entity_id": "cold-hands-and-feet",
+    "entity_ids": [
+      "cold-hands-and-feet"
+    ],
+    "updated_at": "2026-12-12",
+    "sub_topic_type": null,
+    "is_pillar": true,
+    "tenant_key": "thq",
+    "doctor_id": "dr-kim-jumin",
+    "hospital_id": "hospital-thewells-jamsil"
   }
 ]
