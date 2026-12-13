@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-13",
   "entities": {
     "aging": [
       {
@@ -1464,6 +1464,18 @@
           "treatment"
         ],
         "excerpt": "더웰스는 군발두통에 초음파 유도 후두신경 주사를 씁니다."
+      }
+    ],
+    "alopecia": [
+      {
+        "footnote_id": 13,
+        "url": "https://thewells.kr/blog/alopecia",
+        "title": "더웰스의원 — 탈모 종류, 내 증상은 어디에 해당하고 어떤 검사를 받을까?",
+        "post_id": "3500e323-1e41-458d-8d95-644e089d932e",
+        "anchors": [
+          "treatment"
+        ],
+        "excerpt": "탈모종류마다 발생 원인과 모낭의 상태가 다르기 때문에 필요한 치료 방식 역시 달라집니다."
       }
     ]
   }
