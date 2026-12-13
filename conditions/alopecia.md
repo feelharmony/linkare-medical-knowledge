@@ -5,7 +5,7 @@ entity_type: condition
 permalink: /conditions/alopecia/
 title: 탈모증 (탈모 유형 분류)
 title_en: alopecia
-description: 모낭 보존 여부(비반흔성·반흔성)와 분포로 유형을 나누고, 병력·두피 확대경·혈액·조직 검사로 원인을 가리는 탈모의 총괄 항목
+description: '모낭 보존 여부(비반흔성·반흔성)와 분포로 유형을 나누고, 병력·두피 확대경·혈액·조직 검사로 원인을 가리는 탈모의 총괄 항목'
 aliases:
   - 탈모증
   - 탈모 종류
@@ -14,13 +14,14 @@ aliases:
   - 비반흔성 탈모
   - cicatricial alopecia
   - nonscarring alopecia
-last_reviewed: '2026-12-05'
+last_reviewed: '2026-12-13'
 next_review: '2027-03-05'
 quality_status: review
-source_count: 12
+source_count: 13
 source_count_external: 12
-source_count_clinic_pillar: 0
-clinic_footnote_ids: []
+source_count_clinic_pillar: 1
+clinic_footnote_ids:
+  - 13
 external_footnote_ids:
   - 1
   - 2
@@ -36,9 +37,8 @@ external_footnote_ids:
   - 12
 locked: false
 verified_by: 문헌 검토 (PubMed 초록 대조)
-version: 1
+version: 2
 ---
-
 <div class="entity-summary" markdown="1">
 <p class="entity-summary-label">핵심 요약</p>
 
@@ -157,6 +157,8 @@ version: 1
 | 두부 백선 | 보존 | 먹는 항진균제와 바르는 항진균제 병용 |
 | 반흔성 탈모 | 파괴 | 염증 조절로 진행 억제, 심리 지원·가림 |
 
+탈모종류마다 발생 원인과 모낭의 상태가 다르기 때문에 필요한 치료 방식 역시 달라집니다[^13].
+
 ## 예후
 예후는 **모낭이 남아 있는지**에 따라 크게 갈립니다. 휴지기 탈모는 대개 저절로 회복되는 경과를 보이며 [^11], 원인 요인이 없어지면 모발이 다시 자랍니다 [^2][^3]. 원형 탈모도 저절로 좋아지는 비율이 높지만 [^3], 원칙적으로 되돌릴 수 있는 탈모임에도 치료가 어려운 경우가 있습니다 [^1]. 안드로겐성 탈모는 서서히 진행하는 질환이어서 꾸준한 관리가 필요합니다.
 
@@ -178,8 +180,13 @@ version: 1
 
 ---
 
+---
+
 ## Citations
 ### 자사 임상 자료
+<!-- LINKARE:CLINIC-CITATIONS (자동관리·편집금지) -->
+[^13]: [더웰스의원 — 탈모 종류, 내 증상은 어디에 해당하고 어떤 검사를 받을까?](https://thewells.kr/blog/alopecia) · 근거: "탈모종류마다 발생 원인과 모낭의 상태가 다르기 때문에 필요한 치료 방식 역시 달라집니다."
+<!-- /LINKARE:CLINIC-CITATIONS -->
 
 ### 외부 권위 출처
 [^1]: [Wolff H, Fischer TW, Blume-Peytavi U. The Diagnosis and Treatment of Hair and Scalp Diseases. Dtsch Arztebl Int. 2016;113(21):377-386. PMID 27504707. DOI 10.3238/arztebl.2016.0377](https://pubmed.ncbi.nlm.nih.gov/27504707/)
@@ -197,3 +204,4 @@ version: 1
 
 ## Changelog
 - 2026-12-05 v1: 신규 entity 작성 — 탈모 총괄 리뷰(Wolff 2016·Phillips 2017·Mounsey 2009·Ahanogbe 2015), 탈모 진단 CME(Mubki 2014 part I·II), 반흔성 탈모 리뷰(Kanti 2018), 두피 조직검사·두피 확대경 리뷰(Sperling 2023·Pirmez 2023), 안드로겐성 탈모 진단 S1 가이드라인(Blume-Peytavi 2011), 휴지기 탈모 리뷰(Jimeno Ortega 2023), 두부 백선 합의 가이드라인(Mayser 2026)으로 6개 섹션을 받침. source_count_external 0→12.
+- 2026-12-13 v2: 치료 enrich
