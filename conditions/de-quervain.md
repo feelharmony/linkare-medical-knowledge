@@ -13,17 +13,23 @@ aliases:
   - 엄지손목건초염
   - de Quervain tenosynovitis
   - de Quervain's disease
-last_reviewed: '2026-07-03'
+last_reviewed: '2026-12-13'
 next_review: '2026-10-03'
 locked: true
 quality_status: verified
 verified_by: 문헌 및 내부 정합성 검토
-source_count: 5
+source_count: 6
 source_count_external: 5
-source_count_clinic_pillar: 0
-clinic_footnote_ids: []
-external_footnote_ids: [1, 2, 3, 4, 5]
-version: 3
+source_count_clinic_pillar: 1
+clinic_footnote_ids:
+  - 6
+external_footnote_ids:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+version: 2
 ---
 ## 정의
 드퀘르벵 건초염(de Quervain tenosynovitis)은 엄지 쪽 [손목](/body-parts/wrist/)의 첫 번째 신전 구획에서 장무지외전근(APL)과 단무지신근(EPB) 힘줄이 건초 안에서 마찰·협착을 일으켜 [손목 통증](/symptoms/wrist-pain/)을 만드는 질환입니다 [^1][^2]. 엄지와 손목을 함께 쓰는 동작에서 통증이 뚜렷해 “엄지손목건초염”처럼 설명되기도 합니다.
@@ -57,6 +63,8 @@ Finkelstein 또는 Eichhoff 동작에서 엄지 쪽 손목 통증이 재현될 �
 
 임상 설명에서는 드퀘르벵 건초염을 “손목통증” 중 엄지 쪽 건초염형으로 분기하고, [윈백 고주파](/treatments/tecar-rf-therapy/)·[체외충격파](/treatments/eswt/)·[초음파 유도 주사](/treatments/ultrasound-guided-injection/)·PRP/PRF 재생주사·엄지 보조기·생활 부하 조절·수술 의뢰 기준을 자연스럽게 연결합니다.
 
+초음파로 바늘 끝을 보면서 힘줄집 안에 약물을 넣는 초음파 유도 주사로 치료합니다[^6].
+
 ## 예후
 대부분은 부하 조절, 보조기, 국소 스테로이드 주사로 호전될 수 있습니다 [^1][^3]. 그러나 육아·직업·스마트폰 사용처럼 유발 동작이 지속되면 재발할 수 있어, 통증이 줄어든 뒤에도 엄지 사용 패턴과 손목 자세를 조정해야 합니다.
 
@@ -64,8 +72,13 @@ Finkelstein 또는 Eichhoff 동작에서 엄지 쪽 손목 통증이 재현될 �
 
 ---
 
+---
+
 ## Citations
 ### 자사 임상 자료
+<!-- LINKARE:CLINIC-CITATIONS (자동관리·편집금지) -->
+[^6]: [안심튼튼마취통증의학과 — 엄지 힘줄 2개가 붓는 드퀘르뱅 건초염, 초음파 진단과 주사](https://ansimpainfree.kr/blog/de-quervain) · 근거: "초음파로 바늘 끝을 보면서 힘줄집 안에 약물을 넣는 초음파 유도 주사로 치료합니다."
+<!-- /LINKARE:CLINIC-CITATIONS -->
 
 ### 외부 권위 출처
 [^1]: [Challoumas D et al. Management of de Quervain Tenosynovitis: A Systematic Review and Network Meta-Analysis. JAMA Netw Open. 2023;6(10):e2337001. PMID 37889490](https://pubmed.ncbi.nlm.nih.gov/37889490/)
@@ -79,3 +92,4 @@ Finkelstein 또는 Eichhoff 동작에서 엄지 쪽 손목 통증이 재현될 �
 - 2026-07-03 v2: 내용 업데이트.
 - 2026-07-03 v1: 내용 업데이트.
 - 2026-10-12: 외부 각주 정정([^2] PMID 오기 19410987→19410999, [^5] PubMed 에 없는 문헌을 같은 문장(유리술·합병증)을 받치는 Bosman 2022 메타분석으로 교체).
+- 2026-12-13 v2: 치료 enrich
