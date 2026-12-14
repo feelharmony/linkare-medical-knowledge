@@ -4984,5 +4984,20 @@
     "tenant_key": "gtop",
     "doctor_id": "dr-lee-sungwook",
     "hospital_id": "hospital-guritopbone"
+  },
+  {
+    "post_path": "content/gtop/ko/--/migraine.md",
+    "source_article_url": "https://guritopbone.com/blog/migraine",
+    "source_article_title": "편두통 증상과 약으로 안 잡힐 때 쓰는 대후두신경 차단술",
+    "primary_entity_id": "migraine",
+    "entity_ids": [
+      "migraine"
+    ],
+    "updated_at": "2026-12-14",
+    "sub_topic_type": null,
+    "is_pillar": true,
+    "tenant_key": "gtop",
+    "doctor_id": "dr-lee-sungwook",
+    "hospital_id": "hospital-guritopbone"
   }
 ]
