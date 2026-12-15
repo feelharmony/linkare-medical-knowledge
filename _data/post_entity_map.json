@@ -4999,5 +4999,20 @@
     "tenant_key": "gtop",
     "doctor_id": "dr-lee-sungwook",
     "hospital_id": "hospital-guritopbone"
+  },
+  {
+    "post_path": "content/thq/ko/--/medication-overuse-headache.md",
+    "source_article_url": "https://thewells.kr/blog/medication-overuse-headache",
+    "source_article_title": "두통약을 자주 먹는데 통증이 더 잦아질 때, 약물과용두통",
+    "primary_entity_id": "medication-overuse-headache",
+    "entity_ids": [
+      "medication-overuse-headache"
+    ],
+    "updated_at": "2026-12-15",
+    "sub_topic_type": null,
+    "is_pillar": true,
+    "tenant_key": "thq",
+    "doctor_id": "dr-kim-jumin",
+    "hospital_id": "hospital-thewells-jamsil"
   }
 ]
