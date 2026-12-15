@@ -5014,5 +5014,20 @@
     "tenant_key": "thq",
     "doctor_id": "dr-kim-jumin",
     "hospital_id": "hospital-thewells-jamsil"
+  },
+  {
+    "post_path": "content/apfree/ko/-/rhomboid-pain-trigger-point-injection-vs-shockwave.md",
+    "source_article_url": "https://ansimpainfree.kr/blog/rhomboid-pain-trigger-point-injection-vs-shockwave",
+    "source_article_title": "능형근 통증, 율하역에서 주사와 충격파 중 무엇이 맞을까?",
+    "primary_entity_id": "myofascial-pain-syndrome",
+    "entity_ids": [
+      "myofascial-pain-syndrome"
+    ],
+    "updated_at": "2026-12-15",
+    "sub_topic_type": null,
+    "is_pillar": false,
+    "tenant_key": "apfree",
+    "doctor_id": "dr-kwon-jinyeol",
+    "hospital_id": "hospital-ansimpainfree"
   }
 ]
