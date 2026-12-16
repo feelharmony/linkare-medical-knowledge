@@ -5044,5 +5044,20 @@
     "tenant_key": "thr",
     "doctor_id": "dr-park-sungjin",
     "hospital_id": "hospital-thewells-nowon"
+  },
+  {
+    "post_path": "content/gtop/ko/--/scalp-care-hair-shedding-sensitive-scalp.md",
+    "source_article_url": "https://guritopbone.com/blog/scalp-care-hair-shedding-sensitive-scalp",
+    "source_article_title": "두피관리, 교문동에서 빠지는 머리카락 줄이는 데 도움 될까?",
+    "primary_entity_id": "alopecia",
+    "entity_ids": [
+      "alopecia"
+    ],
+    "updated_at": "2026-12-16",
+    "sub_topic_type": null,
+    "is_pillar": false,
+    "tenant_key": "gtop",
+    "doctor_id": "dr-lee-sungwook",
+    "hospital_id": "hospital-guritopbone"
   }
 ]
