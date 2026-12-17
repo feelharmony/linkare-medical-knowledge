@@ -24,7 +24,8 @@
         "facial-asymmetry",
         "cervicogenic-dizziness",
         "vestibular-migraine",
-        "medication-overuse-headache"
+        "medication-overuse-headache",
+        "vasovagal-syncope"
       ]
     },
     {
@@ -196,7 +197,8 @@
         "sarcopenia",
         "fibromyalgia",
         "body-shape-change",
-        "musculoskeletal-pain"
+        "musculoskeletal-pain",
+        "vasovagal-syncope"
       ]
     }
   ],
