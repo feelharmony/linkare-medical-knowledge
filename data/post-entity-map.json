@@ -5074,5 +5074,20 @@
     "tenant_key": "apfree",
     "doctor_id": "dr-kwon-jinyeol",
     "hospital_id": "hospital-ansimpainfree"
+  },
+  {
+    "post_path": "content/thr/ko/--/scalp-odor-causes-sebum-oxidation-seborrheic-dermatitis.md",
+    "source_article_url": "https://thewells.kr/blog/scalp-odor-causes-sebum-oxidation-seborrheic-dermatitis",
+    "source_article_title": "머리 감아도 나는 두피냄새, 중계역에서 원인을 어떻게 찾을까?",
+    "primary_entity_id": "seborrheic-dermatitis",
+    "entity_ids": [
+      "seborrheic-dermatitis"
+    ],
+    "updated_at": "2026-12-17",
+    "sub_topic_type": null,
+    "is_pillar": false,
+    "tenant_key": "thr",
+    "doctor_id": "dr-park-sungjin",
+    "hospital_id": "hospital-thewells-nowon"
   }
 ]
