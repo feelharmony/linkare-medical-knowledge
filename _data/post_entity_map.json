@@ -5059,5 +5059,20 @@
     "tenant_key": "gtop",
     "doctor_id": "dr-lee-sungwook",
     "hospital_id": "hospital-guritopbone"
+  },
+  {
+    "post_path": "content/apfree/ko/---/medial-epicondylitis.md",
+    "source_article_url": "https://ansimpainfree.kr/blog/medial-epicondylitis",
+    "source_article_title": "골프엘보로 불리는 내측상과염, 손목 굴곡근 과사용 원인과 초음파 검사",
+    "primary_entity_id": "medial-epicondylitis",
+    "entity_ids": [
+      "medial-epicondylitis"
+    ],
+    "updated_at": "2026-12-17",
+    "sub_topic_type": null,
+    "is_pillar": true,
+    "tenant_key": "apfree",
+    "doctor_id": "dr-kwon-jinyeol",
+    "hospital_id": "hospital-ansimpainfree"
   }
 ]
