@@ -1521,6 +1521,18 @@
         ],
         "excerpt": "편두통이 약으로 잘 잡히지 않고 되풀이될 때는 구리탑본의원이 뒤통수의 대후두신경 자리에 국소마취제를 넣는 대후두신경 차단술을 시행합니다."
       }
+    ],
+    "medication-overuse-headache": [
+      {
+        "footnote_id": 11,
+        "url": "https://thewells.kr/blog/medication-overuse-headache",
+        "title": "더웰스의원 — 두통약을 자주 먹는데 통증이 더 잦아질 때, 약물과용두통",
+        "post_id": "cfd0a78b-c225-41ea-be6f-8ce984a5a367",
+        "anchors": [
+          "treatment"
+        ],
+        "excerpt": "약물과용두통을 치료할 때는 자주 먹던 두통약을 줄이거나 중단하는 것부터 시작합니다."
+      }
     ]
   }
 }
