@@ -4,7 +4,9 @@ entity_id: medication-overuse-headache
 entity_type: condition
 permalink: /conditions/medication-overuse-headache/
 title: 약물과용두통
-description: 두통약을 자주 먹을수록 두통이 오히려 잦아지는 2차성 두통. 편두통·긴장형 두통이 있는 사람이 급성기 두통약을 월 10~15일 이상 3개월 넘게 쓸 때 생기며, 교육·과용 약물 중단·예방치료로 대부분 호전됩니다.
+description: >-
+  두통약을 자주 먹을수록 두통이 오히려 잦아지는 2차성 두통. 편두통·긴장형 두통이 있는 사람이 급성기 두통약을 월 10~15일 이상 3개월
+  넘게 쓸 때 생기며, 교육·과용 약물 중단·예방치료로 대부분 호전됩니다.
 title_en: medication-overuse headache (MOH)
 aliases:
   - 약물과용두통
@@ -15,15 +17,16 @@ aliases:
   - MOH
   - medication-overuse headache
   - medication overuse headache
-last_reviewed: '2026-12-12'
+last_reviewed: '2026-12-18'
 locked: false
 quality_status: review
 verified_by: 문헌 실조회 검증 (PMID 전건 PubMed esummary 대조)
 next_review: '2027-03-12'
-source_count: 10
+source_count: 11
 source_count_external: 10
-source_count_clinic_pillar: 0
-clinic_footnote_ids: []
+source_count_clinic_pillar: 1
+clinic_footnote_ids:
+  - 11
 external_footnote_ids:
   - 1
   - 2
@@ -35,7 +38,7 @@ external_footnote_ids:
   - 8
   - 9
   - 10
-version: 1
+version: 2
 ---
 <div class="entity-summary" markdown="1">
 <p class="entity-summary-label">핵심 요약</p>
@@ -111,6 +114,8 @@ version: 1
 
 중단의 방식과 예방치료의 시작 시점을 어떻게 조합할지에 대해서는 위 연구들의 결과가 서로 다른 방향을 가리키기도 합니다. 최적의 치료 접근은 대조 시험을 통한 검증이 더 필요한 영역입니다 [^2].
 
+약물과용두통을 치료할 때는 자주 먹던 두통약을 줄이거나 중단하는 것부터 시작합니다[^11].
+
 ## 예후
 적절한 치료는 대개 효과가 높아 두통 부담과 급성기 약 사용량을 줄입니다 [^1]. 다만 **재발이 드물지 않습니다**. 약물 중단 후 4년간 추적한 전향 연구에서 재발률은 6개월 31%, 1년 41%, 4년 45%로, **재발 대부분이 중단 후 첫 1년 안에** 일어났습니다 [^10]. 바탕 두통이 편두통인 경우(4년 재발률 32%)가 긴장형 두통(91%)보다, 트립탄을 과용한 경우(21%)가 진통제를 과용한 경우(71%)보다 재발이 적어, 장기 성과는 바탕 두통의 종류와 과용 약물의 종류에 따라 달라집니다 [^10].
 
@@ -127,9 +132,13 @@ version: 1
 
 ---
 
-## Citations
+---
 
+## Citations
 ### 자사 임상 자료
+<!-- LINKARE:CLINIC-CITATIONS (자동관리·편집금지) -->
+[^11]: [더웰스의원 — 두통약을 자주 먹는데 통증이 더 잦아질 때, 약물과용두통](https://thewells.kr/blog/medication-overuse-headache) · 근거: "약물과용두통을 치료할 때는 자주 먹던 두통약을 줄이거나 중단하는 것부터 시작합니다."
+<!-- /LINKARE:CLINIC-CITATIONS -->
 
 ### 외부 권위 출처
 [^1]: [Ashina S, Terwindt GM, Steiner TJ, et al. Medication overuse headache. Nat Rev Dis Primers. 2023;9(1):5. PMID 36732518. DOI 10.1038/s41572-022-00415-0](https://pubmed.ncbi.nlm.nih.gov/36732518/)
@@ -145,3 +154,4 @@ version: 1
 
 ## Changelog
 - 2026-12-12 v1: 신규 작성. 정의·병태는 Nat Rev Dis Primers 2023 리뷰와 Lancet Neurol 2019 리뷰, 진단 기준은 ICHD-3 기준을 요약한 리뷰와 인구 기반 정의 체계적 고찰, 치료는 EAN 2020 가이드라인과 무작위 대조시험 3건·네트워크 메타분석, 예후는 4년 전향 재발 연구로 받침. source_count_external 0→10.
+- 2026-12-18 v2: 치료 enrich
