@@ -18,16 +18,17 @@ aliases:
   - 전거비인대 손상
   - ankle sprain
   - lateral ankle sprain
-last_reviewed: '2026-12-08'
+last_reviewed: '2026-12-18'
 locked: false
 quality_status: review
 verified_by: 외부 문헌 PMID 대조 (NCBI eutils esummary·초록 확인)
 next_review: '2027-02-27'
-source_count: 12
+source_count: 13
 source_count_external: 11
-source_count_clinic_pillar: 1
+source_count_clinic_pillar: 2
 clinic_footnote_ids:
   - 12
+  - 13
 external_footnote_ids:
   - 1
   - 2
@@ -40,7 +41,7 @@ external_footnote_ids:
   - 9
   - 10
   - 11
-version: 2
+version: 3
 ---
 <div class="entity-summary" markdown="1">
 <p class="entity-summary-label">핵심 요약</p>
@@ -140,6 +141,8 @@ version: 2
 
 외측 발목 염좌와 그 뒤의 만성 발목 불안정성은 신체활동 감소와 이른 외상 후 발목 골관절염으로 이어지는 부담과 연결되므로, 국제 합의는 염좌의 예방과 초기 관리를 강화하도록 권고합니다 [^11]. 만성 불안정으로 넘어갈 가능성을 줄이려면 급성기부터 기계적·감각운동 결함이 있는지 평가하도록 권고됩니다 [^1]. 통증이 가라앉은 것만으로 회복을 판단하지 않고, 균형과 근력이 돌아왔는지 확인한 뒤 운동에 복귀합니다.
 
+발목이 불편한 기간이 길어지면 발목과 종아리 주변의 근막이 뭉치고 굳어 관절을 움직일 때 뻑뻑해질 수 있습니다[^13].
+
 ## 관련 항목
 - [발 통증](/symptoms/foot-pain/)
 - [다리](/body-parts/leg/)
@@ -150,10 +153,13 @@ version: 2
 
 ---
 
+---
+
 ## Citations
 ### 자사 임상 자료
 <!-- LINKARE:CLINIC-CITATIONS (자동관리·편집금지) -->
 [^12]: [안심튼튼마취통증의학과 — 늘어난 인대와 찢어진 발목인대파열, 초음파 검사로 구분하는 법](https://ansimpainfree.kr/blog/ankle-sprain) · 근거: "발목 재활치료는 다친 뒤 굳은 발목이 움직이는 범위를 되찾고, 발을 바깥으로 젖혀 꺾임을 막아 주는 종아리 바깥쪽 근육의 힘을 기르며, 한 발로 섰을 때 흔들리지 않는 균형을 회복하는 치료입니다."
+[^13]: [더웰스의원 — 발목염좌 후 계단 내려갈 때 시큰한 통증, 인대가 다쳤을까?](https://thewells.kr/blog/ankle-sprain) · 근거: "발목이 불편한 기간이 길어지면 발목과 종아리 주변의 근막이 뭉치고 굳어 관절을 움직일 때 뻑뻑해지는 경우가 적지 않습니다."
 <!-- /LINKARE:CLINIC-CITATIONS -->
 
 ### 외부 권위 출처
@@ -172,3 +178,4 @@ version: 2
 ## Changelog
 - 2026-11-27 v1: 신규 작성. 정의·병태는 International Ankle Consortium 합의문과 역학·손상 기전 리뷰, 진단은 오타와 발목 규칙 SR·지연 신체검사 연구·초음파 메타분석 2편, 치료는 네덜란드 근거 기반 가이드라인 개정판과 SR overview, 예후는 임상 경과 SR로 받침. source_count_external 0→11.
 - 2026-12-08 v2: 치료 enrich
+- 2026-12-18 v3: 예후 enrich
