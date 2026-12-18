@@ -11,17 +11,18 @@ aliases:
   - 골프 엘보
   - golfer's elbow
   - medial epicondylitis
-last_reviewed: '2026-07-23'
-source_count: 7
-version: 5
+last_reviewed: '2026-12-18'
+source_count: 8
+version: 6
 locked: true
 quality_status: verified
 verified_by: 문헌 및 내부 정합성 검토
 next_review: '2026-10-03'
 source_count_external: 6
-source_count_clinic_pillar: 1
+source_count_clinic_pillar: 2
 clinic_footnote_ids:
   - 7
+  - 8
 external_footnote_ids:
   - 1
   - 2
@@ -139,8 +140,12 @@ external_footnote_ids:
 
 관련 항목은 [팔꿈치 통증](/symptoms/elbow-pain/), [외측상과염](/conditions/lateral-epicondylitis/), [윈백 고주파](/treatments/tecar-rf-therapy/), [체외충격파](/treatments/eswt/), [PRP 주사](/treatments/prp-injection/)를 참고하세요.
 
+손목을 쓰는 자세를 바꾸고 작업 중간에 쉬는 시간을 두며 손목 스트레칭을 꾸준히 이어 가야 합니다[^8].
+
 ## 예후
 대부분의 내측상과염은 자한정적 경과를 보이는 경우가 많고 단계적·장기적 접근으로 호전될 수 있으나 회복 경과는 개인에 따라 차이가 큽니다 [^3]. 재발이 비교적 흔하므로 회복 후에도 작업 자세 개선·적절한 휴식·꾸준한 스트레칭이 권장됩니다. 수개월 이상 증상이 지속되거나 악화되는 경우에는 척골측부인대 손상·주관절 척골신경 포착·경추 신경근병증 등의 감별이 필요합니다 [^3].
+
+---
 
 ---
 
@@ -150,6 +155,7 @@ external_footnote_ids:
 ### 자사 임상 자료
 <!-- LINKARE:CLINIC-CITATIONS (자동관리·편집금지) -->
 [^7]: [더웰스의원 — 내측상과염 — 팔꿈치 안쪽 통증의 원인·증상·진단](https://thewells.kr/blog/golfers-elbow-medial-epicondylitis) · 근거: "내측상과염은 팔꿈치 안쪽 뼈 돌출부에 붙는 힘줄의 병변입니다."
+[^8]: [안심튼튼마취통증의학과 — 골프엘보로 불리는 내측상과염, 손목 굴곡근 과사용 원인과 초음파 검사](https://ansimpainfree.kr/blog/medial-epicondylitis) · 근거: "내측상과염 치료는 손상된 힘줄에 걸리는 부담을 줄이는 것부터 시작합니다."
 <!-- /LINKARE:CLINIC-CITATIONS -->
 
 ### 외부 권위 출처
@@ -168,3 +174,4 @@ external_footnote_ids:
 - 2026-05-20 v2: 내용 업데이트.
 - 2026-05-20 v1: 내용 업데이트.
 - 2026-07-23 v5: 증상 enrich, 진단 enrich
+- 2026-12-18 v6: 치료 enrich
