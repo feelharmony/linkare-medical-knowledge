@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-18",
   "entities": {
     "aging": [
       {
@@ -1039,6 +1039,16 @@
           "diagnosis"
         ],
         "excerpt": "처음 호소되는 증상은 팔꿈치 안쪽의 뾰족한 통증입니다."
+      },
+      {
+        "footnote_id": 8,
+        "url": "https://ansimpainfree.kr/blog/medial-epicondylitis",
+        "title": "안심튼튼마취통증의학과 — 골프엘보로 불리는 내측상과염, 손목 굴곡근 과사용 원인과 초음파 검사",
+        "post_id": "76f889fd-d7a2-4769-ad95-bfd5fd64cae4",
+        "anchors": [
+          "treatment"
+        ],
+        "excerpt": "내측상과염 치료는 손상된 힘줄에 걸리는 부담을 줄이는 것부터 시작합니다."
       }
     ],
     "plantar-fasciitis": [
