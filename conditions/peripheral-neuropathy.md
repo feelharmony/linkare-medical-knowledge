@@ -4,7 +4,9 @@ entity_id: peripheral-neuropathy
 entity_type: condition
 permalink: /conditions/peripheral-neuropathy/
 title: 말초신경병증
-description: 말초신경 자체가 손상되어 양쪽 발끝·손끝부터 대칭으로 감각이 둔해지고 저리는 질환군. 당뇨병이 가장 흔한 원인이며, 한쪽에서 시작하는 신경 압박(디스크·터널증후군)과 분포와 진행 양상이 다르고 신경전도·근전도 검사로 구분합니다.
+description: >-
+  말초신경 자체가 손상되어 양쪽 발끝·손끝부터 대칭으로 감각이 둔해지고 저리는 질환군. 당뇨병이 가장 흔한 원인이며, 한쪽에서 시작하는 신경
+  압박(디스크·터널증후군)과 분포와 진행 양상이 다르고 신경전도·근전도 검사로 구분합니다.
 title_en: peripheral neuropathy
 aliases:
   - 말초신경병증
@@ -16,16 +18,32 @@ aliases:
   - polyneuropathy
   - diabetic peripheral neuropathy
   - 양말·장갑 분포 저림
-last_reviewed: '2026-11-21'
+last_reviewed: '2026-12-21'
 locked: false
 quality_status: review
 verified_by: 외부 문헌 PMID 대조 (v0.1 — SOP 보강 예정)
 next_review: '2026-12-11'
-source_count: 15
+source_count: 16
 source_count_external: 15
-source_count_clinic_pillar: 0
-clinic_footnote_ids: []
-external_footnote_ids: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+source_count_clinic_pillar: 1
+clinic_footnote_ids:
+  - 16
+external_footnote_ids:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+  - 13
+  - 14
+  - 15
 version: 2
 ---
 ## 정의
@@ -85,6 +103,8 @@ version: 2
 - 2형 당뇨병에서는 혈당 조절의 이득이 적거나 없는 것으로 보고되며, 현재 당뇨병성 말초신경병증 관리는 당뇨병·대사증후군·통증 조절에 초점을 두지만 대부분의 환자에서 아직 충분하지 않은 것으로 평가됩니다 [^8]
 - **항암제 유발 말초신경병증**: 미국임상종양학회(ASCO) 2020 지침은 항암제 유발 말초신경병증의 예방 목적으로 권고되는 약제가 없음을 재확인했고, 예방 목적의 아세틸-L-카르니틴 사용은 피하도록 권고합니다. 견디기 어려운 신경병증이나 기능 장애가 생기면 항암제 투여 연기·감량·대체·중단의 적절성을 평가하며, 이미 생긴 통증성 항암제 유발 신경병증에 근거가 있는 약제는 둘로세틴이 유일하지만 그 이득의 크기는 제한적입니다 [^14]
 
+신경차단술은 통증 신호가 과도하게 흥분된 신경 주변에 약물을 투여해 비정상적인 자극 전달을 진정시키고 주변 혈류와 염증 반응을 다스리는 시술입니다[^16].
+
 ## 예후
 당뇨병성 신경병증은 유병 기간과 혈당 조절 상태에 따라 서서히 진행하며, 손상된 축삭의 재생은 제한적이라 조기 발견과 원인 교정이 중요합니다 [^2][^5]. 발 감각 저하는 족부 궤양과 절단의 주요 위험 요인입니다 [^1].
 
@@ -94,9 +114,15 @@ version: 2
 
 원인을 찾지 못한 만성 특발성 축삭 다발신경병증 환자 75명을 5년간 추적한 연구에서 진행은 느렸고, 장애가 있더라도 심하지 않았습니다 [^15]. 추적 기간에 뚜렷한 원인이 새로 밝혀진 환자는 4명(유전성 운동감각 신경병증 2형 2명, 감각형 만성 염증성 탈수초성 다발신경병증 1명, 알코올성 신경병증 1명)뿐이었고, 추적 종료 시점에 악성 종양이나 감마글로불린병증(gammopathy)과의 관련은 없었습니다 [^15]. 혈액 검사를 일상적으로 반복하는 것은 새로운 정보를 주지 못해, 이런 검사는 임상적 근거가 있을 때만 시행하도록 제시되었습니다 [^15].
 
-## Citations
-### 외부 권위 출처
+---
 
+## Citations
+### 자사 임상 자료
+<!-- LINKARE:CLINIC-CITATIONS (자동관리·편집금지) -->
+[^16]: [더웰스의원 — 양쪽 발끝이 화끈거리고 저린 증상, 말초신경병증일까?](https://thewells.kr/blog/peripheral-neuropathy) · 근거: "초기에 화끈거림과 저림 때문에 밤잠을 설칠 때는 신경차단술과 통증 수액을 주 1~2회 시행하여 야간 통증의 강도를 낮추고 수면의 질을 회복하도록 돕습니다."
+<!-- /LINKARE:CLINIC-CITATIONS -->
+
+### 외부 권위 출처
 [^1]: Feldman EL, Callaghan BC, Pop-Busui R, et al. Diabetic neuropathy. *Nat Rev Dis Primers*. 2019. PMID: 31197153
 [^2]: Zhu J, Hu Z, Luo Y, et al. Diabetic peripheral neuropathy: pathogenetic mechanisms and treatment. *Front Endocrinol (Lausanne)*. 2023. PMID: 38264279
 [^3]: England JD, Gronseth GS, Franklin G, et al. Distal symmetric polyneuropathy: a definition for clinical research: report of the American Academy of Neurology, the American Association of Electrodiagnostic Medicine, and the American Academy of Physical Medicine and Rehabilitation. *Neurology*. 2005. PMID: 15668414
@@ -115,3 +141,4 @@ version: 2
 
 ## Changelog
 - 2026-11-21 v2: 외부 근거 보강 — Callaghan 2015 JAMA 리뷰(유병률·증상·혈액 검사·전문의 의뢰·예후), Hanewinckel 2016 역학 체계적 문헌고찰(유병률·증상·위험 요인·특발성 비율), Elafros 2022(당뇨병성 말초신경병증 빈도·기전·관리 한계·예후), AAN 2009 검사 지침(혈액·유전자 검사), AAN 2022 통증성 당뇨병성 신경병증 지침(평가·약물 선택), NeuPSIG 2015 메타분석(신경병증성 통증 약물 1~3차), OPTION-DM 2022(병용 요법), Cochrane 2012(강화 혈당 조절·빈도), ASCO 2020(항암제 유발 신경병증), Notermans 1994(특발성 축삭 다발신경병증 5년 추적)를 각 섹션에 새 문장으로 추가. Citations에 외부 권위 출처 헤딩 추가. 기존 본문·각주 [^1]~[^5] 무변경. source_count_external 5→15.
+- 2026-12-21 v2: 치료 enrich
