@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-21",
   "entities": {
     "aging": [
       {
@@ -1532,6 +1532,18 @@
           "treatment"
         ],
         "excerpt": "약물과용두통을 치료할 때는 자주 먹던 두통약을 줄이거나 중단하는 것부터 시작합니다."
+      }
+    ],
+    "peripheral-neuropathy": [
+      {
+        "footnote_id": 16,
+        "url": "https://thewells.kr/blog/peripheral-neuropathy",
+        "title": "더웰스의원 — 양쪽 발끝이 화끈거리고 저린 증상, 말초신경병증일까?",
+        "post_id": "1f04bf38-5616-4e4e-a243-4a5b8072f4c5",
+        "anchors": [
+          "treatment"
+        ],
+        "excerpt": "초기에 화끈거림과 저림 때문에 밤잠을 설칠 때는 신경차단술과 통증 수액을 주 1~2회 시행하여 야간 통증의 강도를 낮추고 수면의 질을 회복하도록 돕습니다."
       }
     ]
   }
