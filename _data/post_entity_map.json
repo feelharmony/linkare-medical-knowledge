@@ -5119,5 +5119,20 @@
     "tenant_key": "thq",
     "doctor_id": "dr-kim-jumin",
     "hospital_id": "hospital-thewells-jamsil"
+  },
+  {
+    "post_path": "content/thr/ko/----/alopecia-areata.md",
+    "source_article_url": "https://thewells.kr/blog/alopecia-areata",
+    "source_article_title": "한 곳에서 머리 전체까지, 원형탈모증 유형과 범위별 치료",
+    "primary_entity_id": "alopecia-areata",
+    "entity_ids": [
+      "alopecia-areata"
+    ],
+    "updated_at": "2026-12-23",
+    "sub_topic_type": null,
+    "is_pillar": true,
+    "tenant_key": "thr",
+    "doctor_id": "dr-park-sungjin",
+    "hospital_id": "hospital-thewells-nowon"
   }
 ]
