@@ -5149,5 +5149,20 @@
     "tenant_key": "gtop",
     "doctor_id": "dr-lee-sungwook",
     "hospital_id": "hospital-guritopbone"
+  },
+  {
+    "post_path": "content/gtop/ko/----/shoulder-impingement-surgery-or-exercise.md",
+    "source_article_url": "https://guritopbone.com/blog/shoulder-impingement-surgery-or-exercise",
+    "source_article_title": "어깨충돌증후군 치료, 아천동에서 꼭 뼈 깎는 수술을 해야 할까?",
+    "primary_entity_id": "shoulder-impingement-syndrome",
+    "entity_ids": [
+      "shoulder-impingement-syndrome"
+    ],
+    "updated_at": "2026-12-23",
+    "sub_topic_type": null,
+    "is_pillar": false,
+    "tenant_key": "gtop",
+    "doctor_id": "dr-lee-sungwook",
+    "hospital_id": "hospital-guritopbone"
   }
 ]
