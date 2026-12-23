@@ -5104,5 +5104,20 @@
     "tenant_key": "thq",
     "doctor_id": "dr-kim-jumin",
     "hospital_id": "hospital-thewells-jamsil"
+  },
+  {
+    "post_path": "content/thq/ko/---/menopausal-hot-flushes-face-chest-causes.md",
+    "source_article_url": "https://thewells.kr/blog/menopausal-hot-flushes-face-chest-causes",
+    "source_article_title": "얼굴과 가슴이 확 달아오르는 갱년기 열감, 왜 생기는 걸까?",
+    "primary_entity_id": "menopausal-syndrome",
+    "entity_ids": [
+      "menopausal-syndrome"
+    ],
+    "updated_at": "2026-12-23",
+    "sub_topic_type": null,
+    "is_pillar": false,
+    "tenant_key": "thq",
+    "doctor_id": "dr-kim-jumin",
+    "hospital_id": "hospital-thewells-jamsil"
   }
 ]
