@@ -5179,5 +5179,20 @@
     "tenant_key": "apfree",
     "doctor_id": "dr-kwon-jinyeol",
     "hospital_id": "hospital-ansimpainfree"
+  },
+  {
+    "post_path": "content/thr/ko/--/traction-alopecia-causes-tight-hairstyles.md",
+    "source_article_url": "https://thewells.kr/blog/traction-alopecia-causes-tight-hairstyles",
+    "source_article_title": "매일 꽉 묶는 머리, 견인성 탈모 원인과 공릉동 두피 관리법",
+    "primary_entity_id": "traction-alopecia",
+    "entity_ids": [
+      "traction-alopecia"
+    ],
+    "updated_at": "2026-12-24",
+    "sub_topic_type": null,
+    "is_pillar": false,
+    "tenant_key": "thr",
+    "doctor_id": "dr-park-sungjin",
+    "hospital_id": "hospital-thewells-nowon"
   }
 ]
