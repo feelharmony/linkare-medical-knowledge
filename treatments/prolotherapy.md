@@ -4,7 +4,9 @@ entity_id: prolotherapy
 entity_type: treatment
 permalink: /treatments/prolotherapy/
 title: 프롤로테라피(증식 치료)
-description: 고장성 포도당 등 자극 용액을 인대·건·관절 부위에 주사해 통증 완화·기능 회복을 유도하는 증식 치료. 무릎 골관절염·외측상과염·족저근막염 등에서 보존 치료에 반응이 부족할 때 검토되는 옵션이며, 가이드라인별 권고는 갈립니다.
+description: >-
+  고장성 포도당 등 자극 용액을 인대·건·관절 부위에 주사해 통증 완화·기능 회복을 유도하는 증식 치료. 무릎 골관절염·외측상과염·족저근막염
+  등에서 보존 치료에 반응이 부족할 때 검토되는 옵션이며, 가이드라인별 권고는 갈립니다.
 title_en: prolotherapy
 aliases:
   - 프롤로테라피
@@ -15,16 +17,22 @@ aliases:
   - prolotherapy
   - dextrose prolotherapy
   - hypertonic dextrose injection
-last_reviewed: '2026-05-31'
+last_reviewed: '2026-12-24'
 locked: true
 quality_status: verified
 verified_by: 문헌 및 내부 정합성 검토
 next_review: '2026-08-09'
-source_count: 5
+source_count: 6
 source_count_external: 5
-source_count_clinic_pillar: 0
-clinic_footnote_ids: []
-external_footnote_ids: [2, 3, 4, 5, 6]
+source_count_clinic_pillar: 1
+clinic_footnote_ids:
+  - 7
+external_footnote_ids:
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
 version: 5
 ---
 <div class="entity-summary" markdown="1">
@@ -83,6 +91,8 @@ Reeves 2016 narrative review는 외측상과염·내측상과염·아킬레스�
 ### 그 외
 손가락·손·엄지 OA, 회전근개 건병증, 만성 골반 통증 등에서도 임상 보고와 일부 RCT가 누적되고 있으나, 표준 가이드라인에서 직접 권고로 자리잡은 영역은 제한적입니다 [^2].
 
+같은 자리 통증이 몇 달째 이어진다면, 인대나 힘줄이 뼈에 붙는 부착부 손상을 고려할 수 있습니다[^7].
+
 ## 시술 방식
 환자 평가 후 적응에 맞춰 다음 단계로 진행합니다 [^2].
 
@@ -127,9 +137,14 @@ Reeves 2016 narrative review는 외측상과염·내측상과염·아킬레스�
 
 ---
 
+---
+
 ## Citations
 ### 자사 임상 자료
+<!-- LINKARE:CLINIC-CITATIONS (자동관리·편집금지) -->
+[^7]: [구리탑본의원 — 프롤로주사, 초음파로 손상된 인대와 힘줄 부착부 확인](https://guritopbone.com/blog/prolotherapy) · 근거: "같은 자리 통증이 몇 달째 이어진다면, 뼈가 아니라 인대나 힘줄이 뼈에 붙는 자리인 부착부가 늘어나거나 손상된 채 남아 있을 가능성을 살펴볼 필요가 있습니다."
 - [안심튼튼 — 체외충격파·focused·radial·증식 주사](https://ansimpainfree.kr/knowledge/daegu-extracorporeal-shock-wave-focused-radial-injection)
+<!-- /LINKARE:CLINIC-CITATIONS -->
 
 ### 외부 권위 출처
 [^2]: [Reeves KD, Sit RW, Rabago DP. Dextrose Prolotherapy: A Narrative Review of Basic Science, Clinical Research, and Best Treatment Recommendations. Phys Med Rehabil Clin N Am. 2016;27(4):783-823. PMID 27788902. DOI 10.1016/j.pmr.2016.06.001](https://pubmed.ncbi.nlm.nih.gov/27788902/)
@@ -141,3 +156,4 @@ Reeves 2016 narrative review는 외측상과염·내측상과염·아킬레스�
 ## Changelog
 - 2026-04-28 v3: 내용 업데이트.
 - 2026-05-04 v5: 내용 업데이트.
+- 2026-12-24 v5: 적응증 enrich
