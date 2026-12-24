@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-24",
   "entities": {
     "aging": [
       {
@@ -1544,6 +1544,18 @@
           "treatment"
         ],
         "excerpt": "초기에 화끈거림과 저림 때문에 밤잠을 설칠 때는 신경차단술과 통증 수액을 주 1~2회 시행하여 야간 통증의 강도를 낮추고 수면의 질을 회복하도록 돕습니다."
+      }
+    ],
+    "prolotherapy": [
+      {
+        "footnote_id": 7,
+        "url": "https://guritopbone.com/blog/prolotherapy",
+        "title": "구리탑본의원 — 프롤로주사, 초음파로 손상된 인대와 힘줄 부착부 확인",
+        "post_id": "fde9d4fd-e888-4832-8f2d-f0420fca611c",
+        "anchors": [
+          "when_considered"
+        ],
+        "excerpt": "같은 자리 통증이 몇 달째 이어진다면, 뼈가 아니라 인대나 힘줄이 뼈에 붙는 자리인 부착부가 늘어나거나 손상된 채 남아 있을 가능성을 살펴볼 필요가 있습니다."
       }
     ]
   }
