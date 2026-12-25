@@ -5194,5 +5194,20 @@
     "tenant_key": "thr",
     "doctor_id": "dr-park-sungjin",
     "hospital_id": "hospital-thewells-nowon"
+  },
+  {
+    "post_path": "content/apfree/ko/-/tarsal-tunnel-syndrome-injection-surgery-timing.md",
+    "source_article_url": "https://ansimpainfree.kr/blog/tarsal-tunnel-syndrome-injection-surgery-timing",
+    "source_article_title": "발목터널증후군 주사, 시지에서 몇 번 맞고 수술은 언제 고민할까?",
+    "primary_entity_id": "tarsal-tunnel-syndrome",
+    "entity_ids": [
+      "tarsal-tunnel-syndrome"
+    ],
+    "updated_at": "2026-12-25",
+    "sub_topic_type": null,
+    "is_pillar": false,
+    "tenant_key": "apfree",
+    "doctor_id": "dr-kwon-jinyeol",
+    "hospital_id": "hospital-ansimpainfree"
   }
 ]
