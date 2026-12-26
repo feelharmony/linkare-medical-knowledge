@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-26",
   "entities": {
     "aging": [
       {
@@ -1556,6 +1556,18 @@
           "when_considered"
         ],
         "excerpt": "같은 자리 통증이 몇 달째 이어진다면, 뼈가 아니라 인대나 힘줄이 뼈에 붙는 자리인 부착부가 늘어나거나 손상된 채 남아 있을 가능성을 살펴볼 필요가 있습니다."
+      }
+    ],
+    "hip-osteoarthritis": [
+      {
+        "footnote_id": 19,
+        "url": "https://ansimpainfree.kr/blog/hip-osteoarthritis",
+        "title": "안심튼튼마취통증의학과 — 고관절염 원인과 진행 단계, X-ray 진단과 신경차단술",
+        "post_id": "fa9b7556-a886-4274-ae17-1cbb9c23e683",
+        "anchors": [
+          "treatment"
+        ],
+        "excerpt": "고관절은 엉덩이 깊숙이 넓적다리뼈 머리가 골반 절구에 들어가 있는 관절입니다."
       }
     ]
   }
