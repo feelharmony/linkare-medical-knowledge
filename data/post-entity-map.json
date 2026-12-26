@@ -5209,5 +5209,20 @@
     "tenant_key": "apfree",
     "doctor_id": "dr-kwon-jinyeol",
     "hospital_id": "hospital-ansimpainfree"
+  },
+  {
+    "post_path": "content/thq/ko/--/vasovagal-syncope.md",
+    "source_article_url": "https://thewells.kr/blog/vasovagal-syncope",
+    "source_article_title": "채혈이나 더위 속 식은땀과 쓰러짐, 미주신경성 실신 증상",
+    "primary_entity_id": "vasovagal-syncope",
+    "entity_ids": [
+      "vasovagal-syncope"
+    ],
+    "updated_at": "2026-12-26",
+    "sub_topic_type": null,
+    "is_pillar": true,
+    "tenant_key": "thq",
+    "doctor_id": "dr-kim-jumin",
+    "hospital_id": "hospital-thewells-jamsil"
   }
 ]
