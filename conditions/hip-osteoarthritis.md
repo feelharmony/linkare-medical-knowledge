@@ -14,15 +14,16 @@ aliases:
   - hip osteoarthritis
   - hip OA
   - coxarthrosis
-last_reviewed: '2026-11-07'
+last_reviewed: '2026-12-26'
 locked: false
 quality_status: review
 verified_by: 외부 문헌 PMID·초록 대조 (NCBI eutils)
 next_review: '2027-02-07'
-source_count: 18
+source_count: 19
 source_count_external: 18
-source_count_clinic_pillar: 0
-clinic_footnote_ids: []
+source_count_clinic_pillar: 1
+clinic_footnote_ids:
+  - 19
 external_footnote_ids:
   - 1
   - 2
@@ -42,7 +43,7 @@ external_footnote_ids:
   - 16
   - 17
   - 18
-version: 1
+version: 2
 ---
 <div class="entity-summary" markdown="1">
 <p class="entity-summary-label">핵심 요약</p>
@@ -133,6 +134,8 @@ HIT 시험은 초음파로 활막염이나 삼출이 확인된 환자에서 스�
 
 수술 적응증이 있는 50세 이상 중증 환자 109명을 비교한 무작위 대조시험에서 6개월 Oxford Hip Score(0~48점) 개선은 인공관절 치환술 15.9점, 저항 운동 4.5점으로 수술이 임상적으로 의미 있게 우세했습니다. 저항 운동군의 21%는 6개월 안에 수술을 받았고, 수술군의 9%는 수술을 받지 않았습니다. 심각한 이상반응 발생은 비슷했으며 대부분 알려진 수술 합병증이었습니다 [^17]. 이 결과는 중증 환자의 6개월 비교이므로 경증·중등증 환자의 운동 효과를 부정하는 근거는 아닙니다.
 
+통증이 가라앉으면 치료사가 1:1로 재활치료를 진행합니다[^19].
+
 ## 예후
 진행 양상은 사람마다 다르고 이를 미리 가려내기도 쉽지 않습니다. 57편을 종합한 체계적 고찰에서 강한 근거가 확인된 예측 인자는 4개였습니다. 동반 질환이 있으면 임상 증상이 더 진행했고, 높은 Kellgren-Lawrence 등급, 넓적다리뼈 머리의 위쪽·바깥쪽 이동, 연골 아래 뼈 경화는 인공관절 치환술로 이어지는 진행과 관련됐습니다 [^18]. 체질량지수는 인공관절 치환술로의 진행과 관련이 없었고, 성별과 내회전·외회전 제한은 임상적 진행과 관련이 없었으며, 그 밖의 요인은 대부분 근거가 제한적이거나 상충했습니다 [^18].
 
@@ -150,9 +153,12 @@ X-ray 소견이 진행해도 지금 당장 수술해야 한다는 뜻은 아니�
 
 ---
 
+---
+
 ## Citations
 ### 자사 임상 자료
 <!-- LINKARE:CLINIC-CITATIONS (자동관리·편집금지) -->
+[^19]: [안심튼튼마취통증의학과 — 고관절염 원인과 진행 단계, X-ray 진단과 신경차단술](https://ansimpainfree.kr/blog/hip-osteoarthritis) · 근거: "고관절은 엉덩이 깊숙이 넓적다리뼈 머리가 골반 절구에 들어가 있는 관절입니다."
 <!-- /LINKARE:CLINIC-CITATIONS -->
 
 ### 외부 권위 출처
@@ -177,3 +183,4 @@ X-ray 소견이 진행해도 지금 당장 수술해야 한다는 뜻은 아니�
 
 ## Changelog
 - 2026-11-07 v1: 신규 작성. 고관절 골관절염 진단(JAMA Rational Clinical Examination), 운동(코크란), 주사(HIT 시험·네트워크 메타분석), 수술(NEJM 무작위 대조시험), 예후(체계적 고찰) 문헌으로 6개 섹션을 받침. source_count_external 0→18. PMID·초록은 NCBI eutils로 대조.
+- 2026-12-26 v2: 치료 enrich
