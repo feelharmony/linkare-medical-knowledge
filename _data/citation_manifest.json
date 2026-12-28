@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-28",
   "entities": {
     "aging": [
       {
@@ -1568,6 +1568,18 @@
           "treatment"
         ],
         "excerpt": "통증이 가라앉으면 치료사가 1:1로 재활치료를 진행합니다."
+      }
+    ],
+    "vasovagal-syncope": [
+      {
+        "footnote_id": 19,
+        "url": "https://thewells.kr/blog/vasovagal-syncope",
+        "title": "더웰스의원 — 채혈이나 더위 속 식은땀과 쓰러짐, 미주신경성 실신 증상",
+        "post_id": "92cfd021-3bd1-4da5-aa33-36914c6d3de7",
+        "anchors": [
+          "treatment"
+        ],
+        "excerpt": "식은땀이 나고 속이 메스꺼워지며 시야가 좁아지기 시작하면 그 자리에서 바로 주저앉거나 눕는 것이 가장 확실합니다."
       }
     ]
   }
