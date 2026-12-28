@@ -5239,5 +5239,20 @@
     "tenant_key": "gtop",
     "doctor_id": "dr-lee-sungwook",
     "hospital_id": "hospital-guritopbone"
+  },
+  {
+    "post_path": "content/gtop/ko/----/cervical-spinal-stenosis.md",
+    "source_article_url": "https://guritopbone.com/blog/cervical-spinal-stenosis",
+    "source_article_title": "목협착증 발생 원인과 척수 압박을 찾는 정밀 진단",
+    "primary_entity_id": "cervical-spinal-stenosis",
+    "entity_ids": [
+      "cervical-spinal-stenosis"
+    ],
+    "updated_at": "2026-12-28",
+    "sub_topic_type": null,
+    "is_pillar": true,
+    "tenant_key": "gtop",
+    "doctor_id": "dr-lee-sungwook",
+    "hospital_id": "hospital-guritopbone"
   }
 ]
