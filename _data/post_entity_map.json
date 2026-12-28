@@ -5254,5 +5254,20 @@
     "tenant_key": "gtop",
     "doctor_id": "dr-lee-sungwook",
     "hospital_id": "hospital-guritopbone"
+  },
+  {
+    "post_path": "content/thr/ko/--/minoxidil-side-effects-scalp-itching-flaking.md",
+    "source_article_url": "https://thewells.kr/blog/minoxidil-side-effects-scalp-itching-flaking",
+    "source_article_title": "바른 뒤 두피 각질과 붉어짐, 미녹시딜 부작용과 중계 두피 검사",
+    "primary_entity_id": "hair-loss-medication",
+    "entity_ids": [
+      "hair-loss-medication"
+    ],
+    "updated_at": "2026-12-28",
+    "sub_topic_type": null,
+    "is_pillar": false,
+    "tenant_key": "thr",
+    "doctor_id": "dr-park-sungjin",
+    "hospital_id": "hospital-thewells-nowon"
   }
 ]
