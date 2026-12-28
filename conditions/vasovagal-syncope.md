@@ -5,7 +5,9 @@ entity_type: condition
 permalink: /conditions/vasovagal-syncope/
 title: 미주신경성 실신 (혈관미주신경성 실신)
 title_en: vasovagal syncope
-description: 더위·통증·채혈·오래 서 있기 같은 상황에서 혈압과 심박이 반사적으로 떨어져 잠깐 의식을 잃는 실신. 자세한 병력으로 진단하고, 전구 증상 때 자세를 낮추고 근육에 힘을 주는 대처가 관리의 중심입니다.
+description: >-
+  더위·통증·채혈·오래 서 있기 같은 상황에서 혈압과 심박이 반사적으로 떨어져 잠깐 의식을 잃는 실신. 자세한 병력으로 진단하고, 전구 증상
+  때 자세를 낮추고 근육에 힘을 주는 대처가 관리의 중심입니다.
 aliases:
   - 미주신경성 실신
   - 혈관미주신경성 실신
@@ -14,17 +16,36 @@ aliases:
   - 채혈 중 실신
   - vasovagal syncope
   - neurocardiogenic syncope
-last_reviewed: '2026-12-18'
+last_reviewed: '2026-12-28'
 locked: false
 quality_status: review
 verified_by: 문헌 실조회 검증 (PMID 전건 PubMed esummary·초록 대조)
 next_review: '2027-03-18'
-source_count: 18
+source_count: 19
 source_count_external: 18
-source_count_clinic_pillar: 0
-clinic_footnote_ids: []
-external_footnote_ids: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
-version: 1
+source_count_clinic_pillar: 1
+clinic_footnote_ids:
+  - 19
+external_footnote_ids:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+  - 13
+  - 14
+  - 15
+  - 16
+  - 17
+  - 18
+version: 2
 ---
 <div class="entity-summary" markdown="1">
 <p class="entity-summary-label">핵심 요약</p>
@@ -111,6 +132,8 @@ version: 1
 ### 반복되고 심한 경우
 일부 환자에서는 실신 때 심박이 크게 느려지거나 잠시 멈추는 반사가 동반됩니다. 심장신경절제술(cardioneuroablation)은 선택된 미주신경 반사성 실신이나 미주신경 유발 서맥·방실차단 환자에서 **심박조율기의 대안**으로 떠오른 시술이며, 적절한 환자 선택과 술기가 안전하고 효과적인 사용의 전제 조건입니다 [^17].
 
+식은땀이 나고 속이 메스꺼워지며 시야가 좁아지기 시작하면 그 자리에서 바로 주저앉거나 눕는 것이 가장 확실합니다[^19].
+
 ## 예후
 - 프레이밍햄 심장 연구에서 미주신경성 실신(기립성·약물 관련 포함)은 **심혈관 질환이나 사망 위험 증가와 관련이 없어** 예후가 양호한 것으로 평가되었습니다 [^2]. 반면 심장성 실신은 모든 원인 사망과 심혈관 사건 위험이 높았습니다 [^2].
 - 실신을 겪은 일반인의 평생 실신 횟수는 중앙값 2회(사분위 범위 1~5회)였습니다 [^3].
@@ -128,8 +151,13 @@ version: 1
 
 ---
 
+---
+
 ## Citations
 ### 자사 임상 자료
+<!-- LINKARE:CLINIC-CITATIONS (자동관리·편집금지) -->
+[^19]: [더웰스의원 — 채혈이나 더위 속 식은땀과 쓰러짐, 미주신경성 실신 증상](https://thewells.kr/blog/vasovagal-syncope) · 근거: "식은땀이 나고 속이 메스꺼워지며 시야가 좁아지기 시작하면 그 자리에서 바로 주저앉거나 눕는 것이 가장 확실합니다."
+<!-- /LINKARE:CLINIC-CITATIONS -->
 
 ### 외부 권위 출처
 [^1]: [Alharbi A, Shah M, Gupta M, et al. The efficacy of non-pharmacological and non-pacing therapies in preventing vasovagal syncope: Tilt training, physical counter pressure maneuvers, and yoga - A systematic review and meta-analysis. Auton Neurosci. 2024;251:103144. PMID 38181551. DOI 10.1016/j.autneu.2023.103144](https://pubmed.ncbi.nlm.nih.gov/38181551/)
@@ -153,3 +181,4 @@ version: 1
 
 ## Changelog
 - 2026-12-18 v1: 신규 작성. 발행 대기 글 1편의 entity 매핑 해소. 외부 문헌 18건(PMID 전건 PubMed esummary·초록 대조)으로 정의·병태·증상·진단·치료·예후 6섹션을 받침. 초록이 없는 ESC 2018·ACC/AHA/HRS 2017 가이드라인은 초록 대조 원칙에 따라 인용하지 않음.
+- 2026-12-28 v2: 치료 enrich
