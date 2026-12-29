@@ -4,7 +4,9 @@ entity_id: cervical-spinal-stenosis
 entity_type: condition
 permalink: /conditions/cervical-spinal-stenosis/
 title: 목협착증 (경추 척추관 협착증)
-description: 목뼈의 디스크·뼈·인대가 퇴행해 척추관이나 신경공이 좁아지면서 척수나 신경근이 눌리는 상태. 척수가 눌리면 손 놀림 저하와 보행 불안정이 나타나며, 신경학적 진찰을 MRI로 확인해 진단합니다.
+description: >-
+  목뼈의 디스크·뼈·인대가 퇴행해 척추관이나 신경공이 좁아지면서 척수나 신경근이 눌리는 상태. 척수가 눌리면 손 놀림 저하와 보행 불안정이
+  나타나며, 신경학적 진찰을 MRI로 확인해 진단합니다.
 title_en: cervical spinal stenosis
 aliases:
   - 목협착증
@@ -17,15 +19,16 @@ aliases:
   - cervical stenosis
   - degenerative cervical myelopathy
   - DCM
-last_reviewed: '2026-12-22'
+last_reviewed: '2026-12-29'
 locked: false
 quality_status: review
-verified_by: 외부 문헌 PMID 대조 (NCBI eutils esummary 직조회로 제목·저자·연도 확인, 본문 서술은 각 초록 범위로 제한)
+verified_by: '외부 문헌 PMID 대조 (NCBI eutils esummary 직조회로 제목·저자·연도 확인, 본문 서술은 각 초록 범위로 제한)'
 next_review: '2027-03-22'
-source_count: 15
+source_count: 16
 source_count_external: 15
-source_count_clinic_pillar: 0
-clinic_footnote_ids: []
+source_count_clinic_pillar: 1
+clinic_footnote_ids:
+  - 16
 external_footnote_ids:
   - 1
   - 2
@@ -42,7 +45,7 @@ external_footnote_ids:
   - 13
   - 14
   - 15
-version: 1
+version: 2
 ---
 <div class="entity-summary" markdown="1">
 <p class="entity-summary-label">핵심 요약</p>
@@ -133,6 +136,8 @@ MRI에서 척수 압박이 보이지만 척수증의 증상·징후가 없고 �
 ### 신경근병증이 주된 경우
 척수증이나 뚜렷한 근력 약화가 없으면 최소 6주간 보존 치료를 먼저 시행합니다. 보존 치료에는 목 고정, 소염진통제, 물리치료, 경추 견인, 경막외 스테로이드 주사가 포함됩니다 [^11]. 보존 치료에도 증상이 지속되거나 기능 결손이 뚜렷하면 전방 경추 감압 유합술, 인공 디스크 치환술, 후방 추간공 확장술 같은 수술을 검토하며, 결과를 좋게 하려면 대상 환자를 잘 선별하는 것이 중요합니다 [^11].
 
+척수는 눌리지 않고 목에서 갈라진 신경뿌리만 눌려 한쪽 팔이 저리고 아픈 경우라면, 이동형 영상 장치로 목뼈 구조와 바늘 끝을 실시간으로 보면서 눌린 신경 주위에 약물을 넣는 신경차단술을 시행합니다[^16].
+
 ## 예후
 척수증의 자연경과는 일정하지 않지만, 수술하지 않은 척수증 환자의 20~60%가 시간이 지나며 신경학적으로 악화된다는 중등도 수준의 근거가 있습니다 [^6]. 척수가 둘레 전체로 눌린 범위(원주형 압박 면적)가 악화와 관련된다는 낮은 수준의 근거도 보고되었습니다 [^6]. 이런 자연경과를 근거로, 경증 척수증 환자에게도 질환의 경과와 수술적 감압이라는 선택지를 설명하도록 권고됩니다 [^6]. 진단과 치료가 늦어지면 영구적인 장애가 남을 수 있어 빠른 진단과 치료가 중요합니다 [^1][^5].
 
@@ -154,9 +159,12 @@ MRI에서 척수 압박이 보이지만 척수증의 증상·징후가 없고 �
 
 ---
 
+---
+
 ## Citations
 ### 자사 임상 자료
 <!-- LINKARE:CLINIC-CITATIONS (자동관리·편집금지) -->
+[^16]: [구리탑본의원 — 목협착증 발생 원인과 척수 압박을 찾는 정밀 진단](https://guritopbone.com/blog/cervical-spinal-stenosis) · 근거: "조기 진단과 적절한 치료 시점 판단이 매우 중요합니다"
 <!-- /LINKARE:CLINIC-CITATIONS -->
 
 ### 외부 권위 출처
@@ -178,3 +186,4 @@ MRI에서 척수 압박이 보이지만 척수증의 증상·징후가 없고 �
 
 ## Changelog
 - 2026-12-22 v1: 신규 entity 작성 — 퇴행성 경추 척수증 리뷰(Badhiwala 2020·Nouri 2015·Toledano 2013)로 정의·병태, 사체 척추관 계측(Lee 2007)과 MRI 유병률 연구(Kovalova 2016·Smith 2021 메타분석)로 영상-증상 간극, McCormick 2020·Cook 2010·Behrbalk 2013으로 증상·진단·진단 지연, Radhakrishnan 1994·Woods 2015로 신경근병증, DCM 임상 진료지침(Fehlings 2017)·Rhee 2013 체계적 문헌고찰·AOSpine 북미 전향 연구(Fehlings 2013)·Karadimas 2013으로 치료·예후를 받침. source_count_external 0→15.
+- 2026-12-29 v2: 치료 enrich
