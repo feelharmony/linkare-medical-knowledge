@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "entities": {
     "aging": [
       {
@@ -1580,6 +1580,18 @@
           "treatment"
         ],
         "excerpt": "식은땀이 나고 속이 메스꺼워지며 시야가 좁아지기 시작하면 그 자리에서 바로 주저앉거나 눕는 것이 가장 확실합니다."
+      }
+    ],
+    "cervical-spinal-stenosis": [
+      {
+        "footnote_id": 16,
+        "url": "https://guritopbone.com/blog/cervical-spinal-stenosis",
+        "title": "구리탑본의원 — 목협착증 발생 원인과 척수 압박을 찾는 정밀 진단",
+        "post_id": "3163ee10-83d1-41b6-a481-a67875bbc6a6",
+        "anchors": [
+          "treatment"
+        ],
+        "excerpt": "조기 진단과 적절한 치료 시점 판단이 매우 중요합니다"
       }
     ]
   }
