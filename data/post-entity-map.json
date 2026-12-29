@@ -5269,5 +5269,20 @@
     "tenant_key": "thr",
     "doctor_id": "dr-park-sungjin",
     "hospital_id": "hospital-thewells-nowon"
+  },
+  {
+    "post_path": "content/thq/ko/--/scoliosis-brace-spineco-insurance-duration.md",
+    "source_article_url": "https://thewells.kr/blog/scoliosis-brace-spineco-insurance-duration",
+    "source_article_title": "척추측만증 보조기 스파인코, 보험 적용과 착용 기간은?",
+    "primary_entity_id": "scoliosis",
+    "entity_ids": [
+      "scoliosis"
+    ],
+    "updated_at": "2026-12-29",
+    "sub_topic_type": null,
+    "is_pillar": false,
+    "tenant_key": "thq",
+    "doctor_id": "dr-kim-jumin",
+    "hospital_id": "hospital-thewells-jamsil"
   }
 ]
