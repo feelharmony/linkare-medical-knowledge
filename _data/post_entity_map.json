@@ -5299,5 +5299,20 @@
     "tenant_key": "thr",
     "doctor_id": "dr-park-sungjin",
     "hospital_id": "hospital-thewells-nowon"
+  },
+  {
+    "post_path": "content/gtop/ko/----/eswt-mechanism-how-shockwave-reduces-pain.md",
+    "source_article_url": "https://guritopbone.com/blog/eswt-mechanism-how-shockwave-reduces-pain",
+    "source_article_title": "체외충격파 원리, 동구릉역에서 바늘 없이 통증이 줄어드는 이유는?",
+    "primary_entity_id": "eswt",
+    "entity_ids": [
+      "eswt"
+    ],
+    "updated_at": "2026-12-30",
+    "sub_topic_type": null,
+    "is_pillar": false,
+    "tenant_key": "gtop",
+    "doctor_id": "dr-lee-sungwook",
+    "hospital_id": "hospital-guritopbone"
   }
 ]
