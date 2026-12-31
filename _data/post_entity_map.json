@@ -5329,5 +5329,20 @@
     "tenant_key": "apfree",
     "doctor_id": "dr-kwon-jinyeol",
     "hospital_id": "hospital-ansimpainfree"
+  },
+  {
+    "post_path": "content/thr/ko/--/postpartum-hair-loss-supplements-breastfeeding.md",
+    "source_article_url": "https://thewells.kr/blog/postpartum-hair-loss-supplements-breastfeeding",
+    "source_article_title": "산후탈모 영양제 바로 먹어도 될까? 상계 혈액검사 안내",
+    "primary_entity_id": "telogen-effluvium",
+    "entity_ids": [
+      "telogen-effluvium"
+    ],
+    "updated_at": "2026-12-31",
+    "sub_topic_type": null,
+    "is_pillar": false,
+    "tenant_key": "thr",
+    "doctor_id": "dr-park-sungjin",
+    "hospital_id": "hospital-thewells-nowon"
   }
 ]
