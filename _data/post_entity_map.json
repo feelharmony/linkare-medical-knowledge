@@ -5359,5 +5359,20 @@
     "tenant_key": "apfree",
     "doctor_id": "dr-kwon-jinyeol",
     "hospital_id": "hospital-ansimpainfree"
+  },
+  {
+    "post_path": "content/thq/ko/---/autologous-blood-stem-cell-therapy-return-timeline.md",
+    "source_article_url": "https://thewells.kr/blog/autologous-blood-stem-cell-therapy-return-timeline",
+    "source_article_title": "자가 혈액 줄기세포 치료, 채혈과 정맥 주입 후 일상 복귀 시점",
+    "primary_entity_id": "stem-cell-therapy",
+    "entity_ids": [
+      "stem-cell-therapy"
+    ],
+    "updated_at": "2027-01-02",
+    "sub_topic_type": null,
+    "is_pillar": false,
+    "tenant_key": "thq",
+    "doctor_id": "dr-kim-jumin",
+    "hospital_id": "hospital-thewells-jamsil"
   }
 ]
